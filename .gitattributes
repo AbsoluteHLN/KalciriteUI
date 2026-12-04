@@ -1,0 +1,9 @@
+# 引擎包（src / dist）与工作台同步产物必须字节一致，全部固定 LF。
+#
+# 本仓库 core.autocrlf=true 且此前没有 .gitattributes：Windows 上全新克隆会把这些
+# 文件检出成 CRLF，而 ui-source/v5/node-contract.test.mjs 的
+# 「v5 dist mirrors source and syncs byte-identically to Paralos」
+# 是把 LF 的生成 banner 与源文件片段拼接后，与 dist / Paralos 副本做严格相等比较，
+# 混合换行必然失败。固定 eol=lf 后该断言在任何平台都成立。
+ui-source/** text eol=lf
+artist-Paralos-main/styles/** text eol=lf
