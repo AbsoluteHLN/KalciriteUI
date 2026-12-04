@@ -203,6 +203,182 @@ const motionActionsV4 = [
   { id: "items", label: "Stagger Items", type: "items", variant: "" },
 ]
 
+const themesV42 = [
+  { id: "atelier-limestone", label: "石灰岩 Limestone", swatch: "#fcfbf8", accent: "#214e78", cool: "#924227", ink: "#1d2228" },
+  { id: "atelier-celadon", label: "青瓷 Celadon", swatch: "#f8fbf9", accent: "#1d6350", cool: "#943e23", ink: "#1b2521" },
+  { id: "atelier-parchment", label: "羊皮卷 Parchment", swatch: "#fffcf5", accent: "#8e3b2e", cool: "#26626a", ink: "#29201a" },
+  { id: "atelier-mist", label: "岚灰 Mist", swatch: "#fafbfd", accent: "#36499b", cool: "#8a5214", ink: "#1c212b" },
+  { id: "atelier-obsidian", label: "曜石 Obsidian", swatch: "#1c1f24", accent: "#e0a94f", cool: "#6aa6d8", ink: "#eef0f3" },
+  { id: "atelier-cypress", label: "墨柏 Cypress", swatch: "#17201d", accent: "#d1b67a", cool: "#59b394", ink: "#e7f0ec" },
+  { id: "atelier-inkstone", label: "端砚 Inkstone", swatch: "#1f1b24", accent: "#df9060", cool: "#9a8ed6", ink: "#f1ebf4" },
+  { id: "atelier-midnight", label: "子夜 Midnight", swatch: "#171d26", accent: "#7da4e8", cool: "#55b09f", ink: "#eaeef5" },
+]
+
+const fontsV42 = [
+  { id: "grotesque", label: "兰亭黑 · Grotesque" },
+  { id: "editorial", label: "人文宋 · Editorial" },
+  { id: "display", label: "凝练黑 · Display" },
+  { id: "technical", label: "工程黑 · Technical" },
+  { id: "label", label: "铭牌体 · Label" },
+  { id: "fangsong", label: "清仿宋 · FangSong" },
+]
+
+const bgPresetsV42 = [
+  { id: "limestone-grain", label: "Limestone Grain", note: "mineral paper matte" },
+  { id: "atelier-margin", label: "Atelier Margin", note: "double architectural rule" },
+  { id: "pigment-wash", label: "Pigment Wash", note: "dual-tone ambient tint" },
+  { id: "draft-rules", label: "Draft Rules", note: "28px editorial lines" },
+  { id: "swiss-grid", label: "Swiss Grid", note: "48px modular baseline" },
+  { id: "linen-weave", label: "Linen Weave", note: "fine cross-grain texture" },
+  { id: "quiet", label: "Quiet Studio", note: "pure unornamented plane" },
+]
+
+const motionActionsV42 = [
+  { id: "atelier-settle", label: "Atelier Settle", type: "panel", variant: "atelier-settle" },
+  { id: "rise", label: "Rise", type: "panel", variant: "rise" },
+  { id: "unfold", label: "Unfold", type: "panel", variant: "unfold" },
+  { id: "spring", label: "Spring", type: "panel", variant: "spring" },
+  { id: "slide-left", label: "Slide Left", type: "panel", variant: "slide-left" },
+  { id: "slide-right", label: "Slide Right", type: "panel", variant: "slide-right" },
+  { id: "type-in", label: "Type In", type: "panel", variant: "type-in" },
+  { id: "page-shift", label: "Page Shift", type: "panel", variant: "page-shift" },
+  { id: "items", label: "Stagger Items", type: "items", variant: "" },
+]
+
+const themesV43 = [
+  { id: "construct-endfield", label: "终末地工业 Endfield", swatch: "#12171f", accent: "#f2cb05", cool: "#38d9f5", warm: "#ff8c42" },
+  { id: "construct-rhodes", label: "罗德岛终端 Rhodes", swatch: "#131c24", accent: "#2de2e6", cool: "#6ca8ff", warm: "#ff7b7b" },
+  { id: "construct-neon-noir", label: "霓虹黑色电影 Neon Noir", swatch: "#151224", accent: "#ff3d9a", cool: "#42f2f5", warm: "#ffd166" },
+  { id: "construct-cyber-lime", label: "酸性机能 Cyber Lime", swatch: "#141a12", accent: "#c2ff33", cool: "#38e8d9", warm: "#ff8f40" },
+  { id: "construct-obsidian-copper", label: "黑曜石赤铜 Obsidian Copper", swatch: "#1a1412", accent: "#f59e6c", cool: "#5ce1e6", warm: "#f5cb5c" },
+  { id: "construct-deep-aegir", label: "深海阿戈尔 Aegir", swatch: "#0e1f26", accent: "#2ee6b8", cool: "#6eb5ff", warm: "#f5b841" },
+  { id: "construct-babel-violet", label: "巴别塔虚空 Babel", swatch: "#171322", accent: "#c490ff", cool: "#56e0d8", warm: "#ff9b71" },
+  { id: "construct-bauhaus", label: "包豪斯三原色 Bauhaus", swatch: "#fffdf7", accent: "#9e1c16", cool: "#134c9c", warm: "#734e00" },
+  { id: "construct-matcha-clay", label: "抹茶陶土 Matcha Clay", swatch: "#fafbf6", accent: "#28663d", cool: "#245c73", warm: "#9c4727" },
+  { id: "construct-klein-ivory", label: "克莱因象牙 Klein Ivory", swatch: "#ffffff", accent: "#0037b8", cool: "#096678", warm: "#ad3e12" },
+  { id: "construct-risograph", label: "孔版印刷 Risograph", swatch: "#ffffff", accent: "#a81450", cool: "#0e5ba8", warm: "#0c6e58" },
+  { id: "construct-rhine-lab", label: "莱茵生命 Rhine Lab", swatch: "#fcfefd", accent: "#0a624a", cool: "#1d58b8", warm: "#9e490e" },
+  { id: "construct-kyoto-indigo", label: "京蓝和纸 Kyoto Indigo", swatch: "#fcfcfa", accent: "#23447d", cool: "#12696b", warm: "#a63d2b" },
+  { id: "construct-sandstone", label: "拉特兰砂岩 Sandstone", swatch: "#fffdf9", accent: "#854d07", cool: "#24578a", warm: "#963526" },
+]
+
+const fontsV43 = [
+  { id: "geometric", label: "几何黑 · Geometric" },
+  { id: "grotesque", label: "兰亭黑 · Grotesque" },
+  { id: "editorial", label: "人文宋 · Editorial" },
+  { id: "display", label: "凝练黑 · Display" },
+  { id: "technical", label: "工程黑 · Technical" },
+  { id: "label", label: "铭牌体 · Label" },
+  { id: "fangsong", label: "清仿宋 · FangSong" },
+]
+
+const bgPresetsV43 = [
+  { id: "endfield-grid", label: "Endfield Grid", note: "48px tactical matrix" },
+  { id: "rhodes-contour", label: "Rhodes Contour", note: "radial telemetry arcs" },
+  { id: "swiss-poster-rule", label: "Swiss Poster Rule", note: "asymmetrical poster axes" },
+  { id: "isometric-prism", label: "Isometric Prism", note: "30° vector triangulation" },
+  { id: "hazard-datum", label: "Hazard Datum", note: "diagonal stencil field" },
+  { id: "polar-cross", label: "Polar Cross", note: "concentric polar locus" },
+  { id: "quiet", label: "Quiet Matte", note: "unornamented surface" },
+]
+
+const motionActionsV43 = [
+  { id: "vector-lock", label: "Vector Lock", type: "panel", variant: "vector-lock" },
+  { id: "chamfer-snap", label: "Chamfer Snap", type: "panel", variant: "chamfer-snap" },
+  { id: "poster-drop", label: "Poster Drop", type: "panel", variant: "poster-drop" },
+  { id: "horizon-wipe", label: "Horizon Wipe", type: "panel", variant: "horizon-wipe" },
+  { id: "spring", label: "Spring", type: "panel", variant: "spring" },
+  { id: "slide-left", label: "Slide Left", type: "panel", variant: "slide-left" },
+  { id: "slide-right", label: "Slide Right", type: "panel", variant: "slide-right" },
+  { id: "type-in", label: "Type In", type: "panel", variant: "type-in" },
+  { id: "items", label: "Stagger Items", type: "items", variant: "" },
+]
+
+// ---------------------------------------------------------------- v5 Chord
+// 向量为形 · 平面为体 · 和弦为色
+
+/** 每种纹样暴露三个可调参数（展台滑杆按当前纹样动态改写 min/max/label） */
+const V5_MOTIF_PARAMS = {
+  rosette: [
+    { key: "nodes", label: "节点 NODES", min: 3, max: 36, step: 1, value: 12 },
+    { key: "step", label: "步长 STEP", min: 1, max: 11, step: 1, value: 5 },
+    { key: "rings", label: "环数 RINGS", min: 1, max: 4, step: 1, value: 3 },
+  ],
+  lattice: [
+    { key: "cols", label: "列 COLS", min: 2, max: 16, step: 1, value: 8 },
+    { key: "rows", label: "行 ROWS", min: 2, max: 10, step: 1, value: 5 },
+    { key: "ratio", label: "比例 RATIO", min: 0.1, max: 1, step: 0.01, value: 0.62 },
+  ],
+  contour: [
+    { key: "bands", label: "带数 BANDS", min: 2, max: 16, step: 1, value: 7 },
+    { key: "amplitude", label: "振幅 AMP", min: 0, max: 80, step: 1, value: 38 },
+    { key: "frequency", label: "频率 FREQ", min: 0.5, max: 5, step: 0.1, value: 2.2 },
+  ],
+  polar: [
+    { key: "ticks", label: "刻度 TICKS", min: 6, max: 96, step: 1, value: 48 },
+    { key: "sweep", label: "扫角 SWEEP", min: 30, max: 360, step: 5, value: 300 },
+    { key: "rotation", label: "旋转 ROT", min: 0, max: 360, step: 5, value: 0 },
+  ],
+}
+
+const fontsV5 = [
+  { id: "geometric", label: "几何黑 · Geometric" },
+  { id: "grotesque", label: "兰亭黑 · Grotesque" },
+  { id: "editorial", label: "人文宋 · Editorial" },
+  { id: "display", label: "凝练黑 · Display" },
+  { id: "technical", label: "工程黑 · Technical" },
+  { id: "label", label: "铭牌体 · Label" },
+  { id: "fangsong", label: "清仿宋 · FangSong" },
+]
+
+const bgPresetsV5 = [
+  { id: "chord-lattice", label: "Chord Lattice", note: "48px 十字准星点阵" },
+  { id: "chord-rules", label: "Chord Rules", note: "32px 水平细线" },
+  { id: "chord-hatch", label: "Chord Hatch", note: "16px 45° 斜线" },
+  { id: "chord-dots", label: "Chord Dots", note: "24px 圆点阵" },
+  { id: "chord-quiet", label: "Quiet Matte", note: "无纹样" },
+]
+
+const motionActionsV5 = [
+  { id: "chord-settle", label: "Chord Settle", type: "panel", variant: "chord-settle" },
+  { id: "chord-rise", label: "Chord Rise", type: "panel", variant: "chord-rise" },
+  { id: "chord-pop", label: "Chord Pop", type: "panel", variant: "chord-pop" },
+  { id: "chord-wipe", label: "Chord Wipe", type: "panel", variant: "chord-wipe" },
+  { id: "chord-slide-left", label: "Chord Slide Left", type: "panel", variant: "chord-slide-left" },
+  { id: "chord-slide-right", label: "Chord Slide Right", type: "panel", variant: "chord-slide-right" },
+  { id: "chord-type", label: "Chord Type", type: "panel", variant: "chord-type" },
+  { id: "chord-draw", label: "Chord Draw", type: "panel", variant: "chord-draw" },
+  { id: "items", label: "Stagger Items", type: "items", variant: "" },
+]
+
+/** 插件包未加载时的兜底色卡（与 v5 求解器输出一致） */
+const V5_FALLBACK_THEMES = [
+  { id: "chord-triad-cobalt", label: "三和弦 · 钴蓝 Cobalt", swatch: "#ebf1f8", accent: "#0e519a", cool: "#306103", warm: "#8d293a" },
+  { id: "chord-split-vermilion", label: "分裂互补 · 朱砂 Vermilion", swatch: "#f9edea", accent: "#912816", cool: "#0c5884", warm: "#046056" },
+  { id: "chord-analog-moss", label: "邻近和弦 · 苔绿 Moss", swatch: "#ebf2eb", accent: "#1d6225", cool: "#036152", warm: "#535802" },
+  { id: "chord-tetrad-iris", label: "四和弦 · 鸢尾 Iris", swatch: "#efeff8", accent: "#514393", cool: "#585605", warm: "#8a2e37" },
+  { id: "chord-triad-abyss", label: "三和弦 · 深渊 Abyss", swatch: "#031115", accent: "#47d0f6", cool: "#f49dd7", warm: "#d1bf57" },
+  { id: "chord-split-ember", label: "分裂互补 · 余烬 Ember", swatch: "#170b05", accent: "#fca678", cool: "#96c0fe", warm: "#0cd8dd" },
+  { id: "chord-analog-pine", label: "邻近和弦 · 松墨 Pine", swatch: "#05110c", accent: "#6cd6ab", cool: "#4ad5d8", warm: "#a0ce7f" },
+  { id: "chord-tetrad-plum", label: "四和弦 · 梅紫 Plum", swatch: "#140a15", accent: "#e6a0f1", cool: "#89d481", warm: "#fea56e" },
+]
+
+/** v5 的主题注册表来自插件包（defer 脚本），必须懒读，不能在解析期取值 */
+function getV5Themes() {
+  const api = window.HLN_V5
+  if (api && Array.isArray(api.registry) && api.registry.length) {
+    return api.registry.map((t) => ({
+      id: t.id,
+      label: t.label,
+      swatch: t.swatch,
+      accent: t.accent,
+      cool: t.cool,
+      warm: t.warm,
+    }))
+  }
+  return V5_FALLBACK_THEMES
+}
+
 const themesV38 = [
   { id: "cosmic-euclid", label: "Cosmic Euclid", swatch: "#080c14", accent: "#00f0ff" },
   { id: "pulsar-gold", label: "Pulsar Gold", swatch: "#0e0c08", accent: "#ffb703" },
@@ -412,6 +588,9 @@ const versionDescriptions = {
   "v3.5": "v3.5 Algorithmic Vector, AI-Native, Procedural & Data-Stream Studio",
   "v3.8": "v3.8 Cosmic Viewport Lens — Relativistic Gravitational & Spectroscopic Observatory",
   v4: "v4.0 Folio — Calm Minimal Multi-Pigment Edition",
+  "v4.2": "v4.2 Atelier — Tactile Architectural & Multi-Pigment Studio Edition",
+  "v4.3": "v4.3 Vector Construct — Endfield × Swiss Graphic × Cached Plugin Studio",
+  v5: "v5 Chord — 向量为形 · 平面为体 · 和弦为色",
 }
 
 const skinTokenMap = {
@@ -427,6 +606,9 @@ const root = document.body
 const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)")
 
 function getFontsForVersion(version) {
+  if (version === "v5") return fontsV5
+  if (version === "v4.3") return fontsV43
+  if (version === "v4.2") return fontsV42
   if (version === "v4") return fontsV4
   if (version === "v3.8") return fontsV3
   if (version === "v3.5") return fontsV3
@@ -439,6 +621,9 @@ function getFontsForVersion(version) {
 }
 
 function getThemesForVersion(version) {
+  if (version === "v5") return getV5Themes()
+  if (version === "v4.3") return themesV43
+  if (version === "v4.2") return themesV42
   if (version === "v4") return themesV4
   if (version === "v3.8") return themesV38
   if (version === "v3.5") return themesV35
@@ -451,6 +636,9 @@ function getThemesForVersion(version) {
 }
 
 function getBgPresetsForVersion(version) {
+  if (version === "v5") return bgPresetsV5
+  if (version === "v4.3") return bgPresetsV43
+  if (version === "v4.2") return bgPresetsV42
   if (version === "v4") return bgPresetsV4
   if (version === "v3.8") return bgPresetsV38
   if (version === "v3.5") return bgPresetsV35
@@ -463,6 +651,9 @@ function getBgPresetsForVersion(version) {
 }
 
 function getMotionActionsForVersion(version) {
+  if (version === "v5") return motionActionsV5
+  if (version === "v4.3") return motionActionsV43
+  if (version === "v4.2") return motionActionsV42
   if (version === "v4") return motionActionsV4
   if (version === "v3.8") return motionActionsV38
   if (version === "v3.5") return motionActionsV35
@@ -486,9 +677,15 @@ const stylesheetForVersion = {
   "v3.5": "styles/hln-ui-system-v3.5.css",
   "v3.8": "styles/hln-ui-system-v3.8.css",
   v4: "styles/hln-ui-system-v4.css",
+  "v4.2": "styles/hln-ui-system-v4.2.css",
+  "v4.3": "styles/hln-ui-system-v4.3.css",
+  v5: "styles/hln-ui-system-v5.css",
 }
 
 function getActiveShowcaseLayout() {
+  if (currentUiVersion === "v5") return document.querySelector("#demo-layout-v5")
+  if (currentUiVersion === "v4.3") return document.querySelector("#demo-layout-v43")
+  if (currentUiVersion === "v4.2") return document.querySelector("#demo-layout-v42")
   if (currentUiVersion === "v4") return document.querySelector("#demo-layout-v4")
   if (currentUiVersion === "v3.8") return document.querySelector("#demo-layout-v38")
   if (currentUiVersion === "v3.5") return document.querySelector("#demo-layout-v35")
@@ -498,6 +695,9 @@ function getActiveShowcaseLayout() {
 }
 
 function defaultThemeForVersion(version) {
+  if (version === "v5") return "chord-triad-cobalt"
+  if (version === "v4.3") return "construct-endfield"
+  if (version === "v4.2") return "atelier-limestone"
   if (version === "v4") return "folio-porcelain"
   if (version === "v3.8") return "cosmic-euclid"
   if (version === "v3.5") return "singularity-cyan"
@@ -507,6 +707,9 @@ function defaultThemeForVersion(version) {
 }
 
 function defaultBgForVersion(version) {
+  if (version === "v5") return "chord-lattice"
+  if (version === "v4.3") return "endfield-grid"
+  if (version === "v4.2") return "limestone-grain"
   if (version === "v4") return "paper-grain"
   if (version === "v3.8") return "cosmic-geodesic"
   if (version === "v3.5") return "tensor-stream"
@@ -517,11 +720,15 @@ function defaultBgForVersion(version) {
 }
 
 function defaultFontForVersion(version) {
-  if (version === "v4") return "grotesque"
-  return version === "v3" || version === "v3.2" || version === "v3.5" || version === "v3.8" ? "geometric" : "display"
+  if (version === "v4" || version === "v4.2") return "grotesque"
+  if (version === "v5") return "geometric"
+  return version === "v3" || version === "v3.2" || version === "v3.5" || version === "v3.8" || version === "v4.3" ? "geometric" : "display"
 }
 
 function entryVariantForVersion(version) {
+  if (version === "v5") return "chord-settle"
+  if (version === "v4.3") return "vector-lock"
+  if (version === "v4.2") return "atelier-settle"
   if (version === "v4") return "rise"
   if (version === "v3.8") return "reticle-lock"
   if (version === "v3.5") return "stream-cascade"
@@ -569,13 +776,18 @@ function buildCjkTypographyMatrix() {
 }
 
 function setUiVersion(version) {
-  const allowed = ["v1", "v2", "v2.3", "v2.5", "v3", "v3.2", "v3.5", "v3.8", "v4"]
+  const allowed = ["v1", "v2", "v2.3", "v2.5", "v3", "v3.2", "v3.5", "v3.8", "v4", "v4.2", "v4.3", "v5"]
   if (allowed.indexOf(version) === -1) return
   currentUiVersion = version
 
   const stylesheet = document.getElementById("hln-ui-stylesheet")
   const href = stylesheetForVersion[version]
   if (stylesheet && href && !stylesheet.getAttribute("href")?.endsWith(href)) {
+    stylesheet.addEventListener("load", () => {
+      syncV42PigmentReadouts()
+      syncV43ThemeBridge()
+      syncV5ThemeBridge()
+    }, { once: true })
     stylesheet.setAttribute("href", href)
   }
 
@@ -686,6 +898,8 @@ function setTheme(id) {
   const panelInput = document.querySelector("#skin-panel")
   if (accentInput && theme.accent) accentInput.value = theme.accent
   if (panelInput && theme.swatch) panelInput.value = theme.swatch
+  syncV42PigmentReadouts()
+  syncV43ThemeBridge()
   playMotion(getActiveShowcaseLayout(), "panel", "enter", entryVariantForVersion(currentUiVersion))
 }
 
@@ -731,13 +945,17 @@ function updateSpecimenReadout() {
         ? fontModes[selectedFont] || "var(--hln-ui-font-current)"
         : `${cjkFontTokenMap[selectedCjk]}, ${fontModes[selectedFont]}`
     cjkNode.textContent =
-      currentUiVersion === "v3.5"
-        ? "向量几何流形 · 程序化数流合成 φ = 1.618034"
-        : currentUiVersion === "v3.2"
-          ? "极简线性建筑 · 黄金天际分割 φ = 1.618034"
-          : currentUiVersion === "v3"
-            ? "欧几里得矢量平面 · 黄金分割 φ = 1.618034"
-            : "神经矢量界面合成器 · 精密字形对齐 0.9.8"
+      currentUiVersion === "v4.3"
+        ? "终末地工业 × 瑞士平面矢量 · 插件驱动 φ = 1.618"
+        : currentUiVersion === "v4.2"
+          ? "触感建筑工坊 · 矿物纸张与双颜料秩序 4.2"
+        : currentUiVersion === "v3.5"
+          ? "向量几何流形 · 程序化数流合成 φ = 1.618034"
+          : currentUiVersion === "v3.2"
+            ? "极简线性建筑 · 黄金天际分割 φ = 1.618034"
+            : currentUiVersion === "v3"
+              ? "欧几里得矢量平面 · 黄金分割 φ = 1.618034"
+              : "神经矢量界面合成器 · 精密字形对齐 0.9.8"
   }
   if (subNode) {
     subNode.textContent = `永字八法 · 橫竖撇捺 // ${currentUiVersion.toUpperCase()} det(M) = +1.0000`
@@ -1906,6 +2124,531 @@ function bindV4Controls() {
   paintInkSlider()
 }
 
+function syncV42PigmentReadouts() {
+  const desk = document.querySelector("#demo-layout-v42")
+  if (!desk) return
+  const activeId = root.dataset.hlnTheme
+  const meta = themesV42.find((t) => t.id === activeId)
+  const styles = window.getComputedStyle(root)
+  const accent = meta?.accent || styles.getPropertyValue("--hln-ui-accent").trim()
+  const cool = meta?.cool || styles.getPropertyValue("--hln-ui-accent-cool").trim()
+  const bg1 = meta?.swatch || styles.getPropertyValue("--hln-ui-bg-1").trim()
+  const ink = meta?.ink || styles.getPropertyValue("--hln-ui-text").trim()
+
+  const pairEl = document.querySelector("#v42-masthead-pair")
+  if (pairEl && accent && cool) pairEl.textContent = `${accent} × ${cool}`
+
+  const hexAccent = document.querySelector("#v42-hex-accent")
+  const hexCool = document.querySelector("#v42-hex-cool")
+  const hexSurface = document.querySelector("#v42-hex-surface")
+  const hexInk = document.querySelector("#v42-hex-ink")
+  if (hexAccent && accent) hexAccent.textContent = accent.toUpperCase()
+  if (hexCool && cool) hexCool.textContent = cool.toUpperCase()
+  if (hexSurface && bg1) hexSurface.textContent = bg1.toUpperCase()
+  if (hexInk && ink) hexInk.textContent = ink.toUpperCase()
+}
+
+// v4.2 Atelier — Studio Desk interactivity
+function bindV42Controls() {
+  const desk = document.querySelector("#demo-layout-v42")
+  if (!desk) return
+
+  // Segmented controls (density & surface material)
+  desk.querySelectorAll(".hln-v42-seg").forEach((group) => {
+    const segKind = group.dataset.v42Seg
+    const opts = group.querySelectorAll(".hln-v42-seg__opt")
+    opts.forEach((opt) => {
+      opt.addEventListener("click", () => {
+        opts.forEach((other) => {
+          const active = other === opt
+          other.dataset.active = String(active)
+          other.setAttribute("aria-checked", String(active))
+        })
+        if (segKind === "density" && opt.dataset.v42Density) {
+          const mode = opt.dataset.v42Density
+          desk.dataset.density = mode
+          const label = document.querySelector("#v42-density-readout")
+          const pxMap = { compact: "12px", standard: "16px", relaxed: "22px" }
+          if (label) label.textContent = `${mode.toUpperCase()} · ${pxMap[mode] || "16px"}`
+        } else if (segKind === "material" && opt.dataset.v42Material) {
+          const mat = opt.dataset.v42Material
+          const spec = document.querySelector("#v42-material-specimen")
+          const matLabel = document.querySelector("#v42-material-readout")
+          if (spec) spec.dataset.material = mat
+          if (matLabel) matLabel.textContent = mat.toUpperCase()
+        }
+      })
+    })
+  })
+
+  // Switches
+  desk.querySelectorAll(".hln-v42-switch").forEach((toggle) => {
+    toggle.addEventListener("click", () => {
+      const next = toggle.getAttribute("aria-checked") !== "true"
+      toggle.setAttribute("aria-checked", String(next))
+      toggle.dataset.active = String(next)
+    })
+  })
+
+  // Sliders: Wash alpha & Prose leading
+  const washSlider = document.querySelector("#v42-slider-wash")
+  const washReadout = document.querySelector("#v42-wash-readout")
+  const leadingSlider = document.querySelector("#v42-slider-leading")
+  const leadingReadout = document.querySelector("#v42-leading-readout")
+  const specimenMetrics = document.querySelector("#v42-specimen-metrics")
+
+  const syncSliders = () => {
+    const washVal = Number(washSlider?.value || 10)
+    const leadingVal = (Number(leadingSlider?.value || 165) / 100).toFixed(2)
+    if (washSlider) {
+      const wPct = ((washVal - 6) / (18 - 6)) * 100
+      washSlider.style.setProperty("--fill", `${wPct}%`)
+    }
+    if (leadingSlider) {
+      const lPct = ((Number(leadingSlider.value) - 145) / (185 - 145)) * 100
+      leadingSlider.style.setProperty("--fill", `${lPct}%`)
+    }
+    desk.style.setProperty("--hln-v42-wash-alpha", `${washVal}%`)
+    desk.style.setProperty("--hln-v42-prose-leading", leadingVal)
+    if (washReadout) washReadout.textContent = `${washVal}%`
+    if (leadingReadout) leadingReadout.textContent = leadingVal
+    if (specimenMetrics) specimenMetrics.textContent = `${leadingVal} LEADING · ${washVal}% WASH`
+  }
+  washSlider?.addEventListener("input", syncSliders)
+  leadingSlider?.addEventListener("input", syncSliders)
+  syncSliders()
+
+  // Live Composer: char count, quick-insert snippets & message append
+  const thread = document.querySelector("#v42-thread")
+  const threadCount = document.querySelector("#v42-thread-count")
+  const composerInput = document.querySelector("#v42-composer-input")
+  const charCount = document.querySelector("#v42-char-count")
+  const sendBtn = document.querySelector("#v42-send-btn")
+
+  const updateCharCount = () => {
+    if (charCount && composerInput) {
+      charCount.textContent = `${composerInput.value.length} 字`
+    }
+  }
+  composerInput?.addEventListener("input", updateCharCount)
+
+  desk.querySelectorAll("[data-v42-snippet]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (!composerInput) return
+      const snippet = btn.dataset.v42Snippet || ""
+      composerInput.value = composerInput.value ? `${composerInput.value}\n${snippet}` : snippet
+      updateCharCount()
+      composerInput.focus()
+    })
+  })
+
+  const appendMessage = () => {
+    if (!composerInput || !thread) return
+    const text = composerInput.value.trim()
+    if (!text) return
+    const now = new Date()
+    const hh = String(now.getHours()).padStart(2, "0")
+    const mm = String(now.getMinutes()).padStart(2, "0")
+
+    const msg = document.createElement("div")
+    msg.className = "hln-v42-msg hln-v42-msg--user"
+    msg.dataset.hlnMotion = "item"
+    const meta = document.createElement("div")
+    meta.className = "hln-v42-msg__meta"
+    meta.innerHTML = `<span>设计师 · ${hh}:${mm}</span><span class="hln-v42-msg__tag">LIVE NOTE</span>`
+    const body = document.createElement("p")
+    body.className = "hln-v42-msg__body"
+    body.textContent = text
+    msg.append(meta, body)
+    thread.append(msg)
+    composerInput.value = ""
+    updateCharCount()
+    if (threadCount) {
+      threadCount.textContent = `${thread.querySelectorAll(".hln-v42-msg").length} 条记录`
+    }
+    thread.scrollTop = thread.scrollHeight
+    playMotion(msg, "item", "enter", "type-in")
+  }
+
+  sendBtn?.addEventListener("click", appendMessage)
+  composerInput?.addEventListener("keydown", (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key === "Enter") {
+      e.preventDefault()
+      appendMessage()
+    }
+  })
+
+  // Interactive Split-Pane Handle
+  const splitBox = document.querySelector("#v42-split-box")
+  const splitHandle = document.querySelector("#v42-split-handle")
+  const splitLeft = document.querySelector("#v42-split-left")
+  const splitRight = document.querySelector("#v42-split-right")
+  const splitReadout = document.querySelector("#v42-split-readout")
+  if (splitBox && splitHandle && splitLeft && splitRight) {
+    let dragging = false
+    const applySplit = (pct) => {
+      const clamped = Math.min(78, Math.max(22, Math.round(pct)))
+      const comp = 100 - clamped
+      splitBox.style.gridTemplateColumns = `${clamped}fr auto ${comp}fr`
+      splitLeft.textContent = `主画布 ${clamped}%`
+      splitRight.textContent = `边注 ${comp}%`
+      if (splitReadout) splitReadout.textContent = `${clamped}% / ${comp}%`
+    }
+    splitHandle.addEventListener("pointerdown", (e) => {
+      dragging = true
+      splitHandle.setPointerCapture?.(e.pointerId)
+    })
+    splitHandle.addEventListener("pointermove", (e) => {
+      if (!dragging) return
+      const rect = splitBox.getBoundingClientRect()
+      applySplit(((e.clientX - rect.left) / rect.width) * 100)
+    })
+    splitHandle.addEventListener("pointerup", () => {
+      dragging = false
+    })
+    splitHandle.addEventListener("keydown", (e) => {
+      const cur = parseInt(splitLeft.textContent.replace(/\D+/g, ""), 10) || 62
+      if (e.key === "ArrowLeft") {
+        e.preventDefault()
+        applySplit(cur - 4)
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault()
+        applySplit(cur + 4)
+      }
+    })
+  }
+
+  // Interactive Stepper
+  const stepButtons = desk.querySelectorAll(".hln-v42-step")
+  stepButtons.forEach((btn, idx) => {
+    btn.addEventListener("click", () => {
+      stepButtons.forEach((other, j) => {
+        other.removeAttribute("aria-current")
+        if (j < idx) other.dataset.state = "done"
+        else if (j === idx) {
+          other.dataset.state = "current"
+          other.setAttribute("aria-current", "step")
+        } else {
+          other.dataset.state = "pending"
+        }
+      })
+    })
+  })
+
+  // Interactive Acceptance Checklist
+  const checkItems = desk.querySelectorAll(".hln-v42-check-item")
+  const checkSummary = document.querySelector("#v42-check-summary")
+  const syncChecklist = () => {
+    const done = [...checkItems].filter((el) => el.dataset.active === "true").length
+    if (checkSummary) checkSummary.textContent = `${done} / ${checkItems.length} 已通过`
+  }
+  checkItems.forEach((item) => {
+    item.addEventListener("click", () => {
+      const next = item.dataset.active !== "true"
+      item.dataset.active = String(next)
+      item.setAttribute("aria-pressed", String(next))
+      const box = item.querySelector(".hln-v42-check-box")
+      if (box) box.textContent = next ? "✓" : ""
+      syncChecklist()
+    })
+  })
+
+  // Action bar feedback
+  const actionStatus = document.querySelector("#v42-action-status")
+  document.querySelector("#v42-btn-publish")?.addEventListener("click", () => {
+    if (actionStatus) actionStatus.textContent = "已定稿 v4.2"
+  })
+  document.querySelector("#v42-btn-export")?.addEventListener("click", () => {
+    if (actionStatus) actionStatus.textContent = "令牌已就绪"
+  })
+  document.querySelector("#v42-btn-replay")?.addEventListener("click", () => {
+    if (actionStatus) actionStatus.textContent = "重播入场"
+    playMotion(desk, "panel", "enter", "atelier-settle")
+    playMotion(desk, "item", "enter", "atelier-settle")
+  })
+  document.querySelector("#v42-btn-reset")?.addEventListener("click", () => {
+    if (washSlider) washSlider.value = "10"
+    if (leadingSlider) leadingSlider.value = "165"
+    syncSliders()
+    desk.querySelector('[data-v42-density="standard"]')?.click()
+    desk.querySelector('[data-v42-material="panel"]')?.click()
+    if (actionStatus) actionStatus.textContent = "已重置参数"
+  })
+
+  syncV42PigmentReadouts()
+}
+
+let v43AtlasController = null
+
+function syncV43ThemeBridge() {
+  const desk = document.querySelector("#demo-layout-v43")
+  if (!desk || currentUiVersion !== "v4.3") return
+  const meta = themesV43.find((t) => t.id === root.dataset.hlnTheme) || themesV43[0]
+  const mastheadTag = document.querySelector("#v43-masthead-theme")
+  const posterAccent = document.querySelector("#v43-poster-accent")
+  const posterCool = document.querySelector("#v43-poster-cool")
+  const posterWarm = document.querySelector("#v43-poster-warm")
+  if (mastheadTag) mastheadTag.textContent = `${meta.id.replace("construct-", "").toUpperCase()} // ${meta.accent.toUpperCase()}`
+  if (posterAccent) posterAccent.textContent = `ACCENT ${meta.accent.toUpperCase()}`
+  if (posterCool) posterCool.textContent = `COOL ${meta.cool.toUpperCase()}`
+  if (posterWarm) posterWarm.textContent = `WARM ${meta.warm.toUpperCase()}`
+  desk.querySelectorAll("[data-v43-palette]").forEach((chip) => {
+    chip.dataset.active = String(chip.dataset.v43Palette === meta.id)
+  })
+  v43AtlasController?.update({})
+}
+
+// v4.3 Vector Construct — D3 / Marked+KaTeX / Zod Plugin Studio
+function bindV43Controls() {
+  const desk = document.querySelector("#demo-layout-v43")
+  if (!desk) return
+  const plugins = window.HLN_V43_PLUGINS
+
+  // 0A. Quick Color-Card Strip (14 themes)
+  const paletteStrip = document.querySelector("#v43-palette-strip")
+  if (paletteStrip) {
+    themesV43.forEach((t) => {
+      const chip = document.createElement("button")
+      chip.type = "button"
+      chip.className = "hln-v43-color-chip"
+      chip.dataset.v43Palette = t.id
+      chip.dataset.active = String(t.id === themesV43[0].id)
+      chip.innerHTML = `<span class="hln-v43-chip-dots"><i style="background:${t.swatch}"></i><i style="background:${t.accent}"></i><i style="background:${t.cool}"></i><i style="background:${t.warm}"></i></span><span>${t.label.split(" ")[0]}</span>`
+      chip.addEventListener("click", () => {
+        setTheme(t.id)
+      })
+      paletteStrip.append(chip)
+    })
+  }
+
+  // 0B. Panel Surface Preset Switcher (7 presets)
+  const mastheadPreset = document.querySelector("#v43-masthead-preset")
+  desk.querySelectorAll("[data-v43-panel-preset]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const preset = btn.dataset.v43PanelPreset || "tactical-bracket"
+      desk.dataset.panelPreset = preset
+      desk.querySelectorAll("[data-v43-panel-preset]").forEach((b) => {
+        b.dataset.active = String(b === btn)
+      })
+      if (mastheadPreset) mastheadPreset.textContent = `PANEL: ${preset.split("-")[0].toUpperCase()}`
+    })
+  })
+
+  // 1. Vector Atlas (D3)
+  const stage = document.querySelector("#v43-vector-stage")
+  const kpiNodes = document.querySelector("#v43-kpi-nodes")
+  const kpiEdges = document.querySelector("#v43-kpi-edges")
+  const kpiBasis = document.querySelector("#v43-kpi-basis")
+  const couplingSlider = document.querySelector("#v43-slider-coupling")
+  const phaseSlider = document.querySelector("#v43-slider-phase")
+  const couplingVal = document.querySelector("#v43-coupling-val")
+  const phaseVal = document.querySelector("#v43-phase-val")
+
+  if (stage && plugins?.mountVectorAtlas) {
+    v43AtlasController = plugins.mountVectorAtlas(stage, {
+      mode: "topology",
+      coupling: 62,
+      phaseDeg: 45,
+      onTelemetry: ({ nodes, edges, basis }) => {
+        if (kpiNodes) kpiNodes.textContent = String(nodes)
+        if (kpiEdges) kpiEdges.textContent = String(edges)
+        if (kpiBasis) kpiBasis.textContent = basis
+      },
+    })
+  }
+
+  desk.querySelectorAll("[data-v43-vec-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      desk.querySelectorAll("[data-v43-vec-mode]").forEach((b) => {
+        b.dataset.active = String(b === btn)
+      })
+      v43AtlasController?.update({ mode: btn.dataset.v43VecMode })
+    })
+  })
+
+  const updateAtlasSliders = () => {
+    const c = Number(couplingSlider?.value || 62)
+    const p = Number(phaseSlider?.value || 45)
+    if (couplingVal) couplingVal.textContent = `${c}%`
+    if (phaseVal) phaseVal.textContent = `${p}°`
+    v43AtlasController?.update({ coupling: c, phaseDeg: p })
+  }
+  couplingSlider?.addEventListener("input", updateAtlasSliders)
+  phaseSlider?.addEventListener("input", updateAtlasSliders)
+
+  // 2. Editorial Brief (Marked + KaTeX)
+  const briefInput = document.querySelector("#v43-brief-input")
+  const briefPreview = document.querySelector("#v43-brief-preview")
+  const briefPresets = {
+    endfield: `### EF-4.3 // 矢量平面指令\n- **几何切角**：$\\theta = 45^\\circ$ 工业倒角与角标视准线\n- **仿射投影**：$$M(\\theta) = \\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}, \\quad \\det(M)=1$$\n修改此处文本可实时重渲染上方公式与 Markdown。`,
+    affine: `### 正交基底与特征值分解\n- **谱分解**：$$A = Q \\Lambda Q^{\\mathsf{T}}, \\quad \\lambda_1 = \\varphi \\approx 1.6180$$\n- **对比度契约**：所有文本层级满足 $C \\ge 4.5$ (WCAG AA)。`,
+    swiss: `### 瑞士平面栅格律 · Swiss Grid\n1. 非对称三栏比率：$1.12 : 1.04 : 0.92$\n2. 模数基线：$$u_n = 4 \\cdot F_n \\; (n \\ge 1)$$\n3. 插件载荷严格从 \`E:\\\\dependency-cache\` 离线打包。`,
+  }
+
+  const renderBrief = () => {
+    if (!briefInput || !briefPreview || !plugins?.renderEditorialBrief) return
+    briefPreview.innerHTML = plugins.renderEditorialBrief(briefInput.value)
+  }
+  briefInput?.addEventListener("input", renderBrief)
+  desk.querySelectorAll("[data-v43-brief-preset]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      desk.querySelectorAll("[data-v43-brief-preset]").forEach((b) => {
+        b.dataset.active = String(b === btn)
+      })
+      const key = btn.dataset.v43BriefPreset || "endfield"
+      if (briefInput && briefPresets[key]) {
+        briefInput.value = briefPresets[key]
+        renderBrief()
+      }
+    })
+  })
+  renderBrief()
+
+  // 3. Button Preset Lab & Split Handle
+  const ctrlStatus = document.querySelector("#v43-ctrl-status")
+  const btnGallery = document.querySelector("#v43-btn-gallery")
+  desk.querySelectorAll("[data-v43-shape-pick]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const shape = btn.dataset.v43ShapePick || "chamfer"
+      desk.querySelectorAll("[data-v43-shape-pick]").forEach((b) => {
+        b.dataset.active = String(b === btn)
+      })
+      btnGallery?.querySelectorAll("[data-hln-ui-control]").forEach((target) => {
+        target.dataset.btnShape = shape
+      })
+      if (ctrlStatus) ctrlStatus.textContent = `SHAPE: ${shape.toUpperCase()}`
+    })
+  })
+  document.querySelector("#v43-btn-deploy")?.addEventListener("click", () => {
+    if (ctrlStatus) ctrlStatus.textContent = "ACCENT FIRED"
+  })
+  document.querySelector("#v43-btn-pulse")?.addEventListener("click", () => {
+    if (ctrlStatus) ctrlStatus.textContent = "COOL + TOPOLOGY"
+    v43AtlasController?.update({})
+  })
+  document.querySelector("#v43-btn-warm")?.addEventListener("click", () => {
+    if (ctrlStatus) ctrlStatus.textContent = "WARM PIGMENT"
+  })
+  document.querySelector("#v43-btn-gradient")?.addEventListener("click", () => {
+    if (ctrlStatus) ctrlStatus.textContent = "GRADIENT SPECTRUM"
+  })
+  document.querySelector("#v43-btn-bracket")?.addEventListener("click", () => {
+    if (ctrlStatus) ctrlStatus.textContent = "GHOST READY"
+  })
+  document.querySelector("#v43-btn-abort")?.addEventListener("click", () => {
+    if (couplingSlider) couplingSlider.value = "62"
+    if (phaseSlider) phaseSlider.value = "45"
+    updateAtlasSliders()
+    if (ctrlStatus) ctrlStatus.textContent = "STANDBY"
+  })
+
+  const splitBox = document.querySelector("#v43-split-box")
+  const splitHandle = document.querySelector("#v43-split-handle")
+  const splitLeft = document.querySelector("#v43-split-left")
+  const splitRight = document.querySelector("#v43-split-right")
+  if (splitBox && splitHandle && splitLeft && splitRight) {
+    let dragging = false
+    const applySplit = (pct) => {
+      const clamped = Math.min(78, Math.max(22, Math.round(pct)))
+      splitBox.style.gridTemplateColumns = `${clamped}fr auto ${100 - clamped}fr`
+      splitLeft.textContent = `SECTOR A · ${clamped}%`
+      splitRight.textContent = `SECTOR B · ${100 - clamped}%`
+    }
+    splitHandle.addEventListener("pointerdown", (e) => {
+      dragging = true
+      splitHandle.setPointerCapture?.(e.pointerId)
+    })
+    splitHandle.addEventListener("pointermove", (e) => {
+      if (!dragging) return
+      const rect = splitBox.getBoundingClientRect()
+      applySplit(((e.clientX - rect.left) / rect.width) * 100)
+    })
+    splitHandle.addEventListener("pointerup", () => { dragging = false })
+  }
+
+  // 4. Zod Plugin Registry Rack
+  const rack = document.querySelector("#v43-plugin-rack")
+  const zodStatus = document.querySelector("#v43-zod-status")
+  const mastheadPlugins = document.querySelector("#v43-masthead-plugins")
+  const manifests = [
+    {
+      api: "kalcirite.workbench/1",
+      id: "kalcirite.vector-atlas",
+      displayName: "Vector Atlas (D3.js)",
+      version: "4.3.0",
+      entry: "styles/v43-plugins.bundle.js#mountVectorAtlas",
+      capabilities: ["vector-topology", "polar-locus", "rose-spectrum", "harmonic-bezier"],
+      surfaces: ["v43-vector-stage"],
+      hostCapabilities: ["theme-tokens", "reduced-motion"],
+    },
+    {
+      api: "kalcirite.workbench/1",
+      id: "kalcirite.editorial-brief",
+      displayName: "Editorial Brief (Marked + KaTeX)",
+      version: "4.3.0",
+      entry: "styles/v43-plugins.bundle.js#renderEditorialBrief",
+      capabilities: ["markdown-render", "katex-mathml"],
+      surfaces: ["v43-brief-preview"],
+      hostCapabilities: ["theme-tokens"],
+    },
+    {
+      api: "kalcirite.workbench/1",
+      id: "kalcirite.plugin-registry",
+      displayName: "Manifest Guard (Zod)",
+      version: "4.3.0",
+      entry: "styles/v43-plugins.bundle.js#validatePluginManifest",
+      capabilities: ["manifest-validation", "skin-validation"],
+      surfaces: ["v43-plugin-rack"],
+      hostCapabilities: ["skin-tokens"],
+    },
+  ]
+
+  if (rack) {
+    rack.innerHTML = ""
+    let validCount = 0
+    const enabledState = new Map(manifests.map((m) => [m.id, true]))
+
+    const updatePluginCount = () => {
+      const activeCount = [...enabledState.values()].filter(Boolean).length
+      if (mastheadPlugins) mastheadPlugins.textContent = `PLUGINS ${activeCount}/${manifests.length}`
+      if (zodStatus) zodStatus.textContent = `${validCount} / ${manifests.length} MANIFESTS ZOD-VERIFIED`
+    }
+
+    manifests.forEach((m) => {
+      const check = plugins?.validatePluginManifest ? plugins.validatePluginManifest(m) : { success: true }
+      if (check.success) validCount++
+
+      const card = document.createElement("div")
+      card.className = "hln-v43-plugin-card"
+      card.dataset.enabled = "true"
+      card.innerHTML = `
+        <div class="hln-v43-plugin-info">
+          <strong>${m.displayName}</strong>
+          <small>${m.id} · v${m.version} · ${m.api}</small>
+        </div>
+        <div class="hln-v43-plugin-meta">
+          <span class="hln-v43-tag" data-tone="${check.success ? "success" : "danger"}">${check.success ? "ZOD VALID" : "INVALID"}</span>
+          <button type="button" data-hln-ui-control data-shape="chamfer" data-active="true" aria-pressed="true">已挂载</button>
+        </div>
+      `
+      const toggleBtn = card.querySelector("button")
+      toggleBtn?.addEventListener("click", () => {
+        const next = !enabledState.get(m.id)
+        enabledState.set(m.id, next)
+        card.dataset.enabled = String(next)
+        toggleBtn.dataset.active = String(next)
+        toggleBtn.setAttribute("aria-pressed", String(next))
+        toggleBtn.textContent = next ? "已挂载" : "已停用"
+        if (m.id === "kalcirite.vector-atlas" && stage) stage.style.opacity = next ? "1" : "0.28"
+        if (m.id === "kalcirite.editorial-brief" && briefPreview) briefPreview.style.opacity = next ? "1" : "0.35"
+        updatePluginCount()
+      })
+      rack.append(card)
+    })
+    updatePluginCount()
+  }
+}
+
 function updateMotionStatus() {
   const motionStatus = document.querySelector("#motion-status")
   if (motionStatus) {
@@ -1915,9 +2658,397 @@ function updateMotionStatus() {
   }
 }
 
+// ====================================================================
+// v5 Chord — 向量舞台 / 和弦求解器 / 平面组件 / 动效实验台 / 插件架
+// ====================================================================
+
+let v5StageController = null
+let v5SkinDispose = null
+const v5Solver = { mode: "triad", baseHue: 255, polarity: "light", chroma: 0.15 }
+
+function v5SetText(selector, value) {
+  const node = document.querySelector(selector)
+  if (node) node.textContent = String(value)
+}
+
+/** 报头徽记跟随当前主题（或已挂载的皮肤） */
+function syncV5ThemeBridge() {
+  const api = window.HLN_V5
+  const desk = document.querySelector("#demo-layout-v5")
+  if (!api || !desk) return
+
+  const skinId = root.dataset.hlnSkin
+  const entry = api.registry.find((t) => t.id === root.dataset.hlnTheme) ?? api.registry[0]
+  if (!entry) return
+
+  v5SetText("#v5-masthead-theme", skinId ? `${skinId} · SKIN` : entry.id)
+  v5SetText("#v5-masthead-mode", `${String(entry.mode).toUpperCase()} · ${entry.baseHue}°`)
+  v5SetText("#v5-masthead-polarity", entry.polarity === "dark" ? "DARK" : "LIGHT")
+}
+
+function bindV5Controls() {
+  const desk = document.querySelector("#demo-layout-v5")
+  if (!desk) return
+  const api = window.HLN_V5
+  const plugins = window.HLN_V5_PLUGINS
+  if (!api) return
+
+  // ------------------------------------------------------------ 01 求解器
+  const solve = () => api.solvePalette({
+    mode: v5Solver.mode,
+    baseHue: v5Solver.baseHue,
+    polarity: v5Solver.polarity,
+    chroma: v5Solver.chroma,
+    neutralChroma: v5Solver.polarity === "dark" ? 0.024 : 0.012,
+  })
+
+  const renderSolver = () => {
+    const { tokens, meta } = solve()
+    const readout = document.querySelector("#v5-solver-readout")
+    const worst = (fg) => Math.min(...meta.surfaces.map((bg) => api.contrast(fg, bg)))
+
+    if (readout) {
+      const cells = [
+        { role: "ACCENT", hue: meta.hues.accent, ink: meta.accent, fill: meta.fill, tint: tokens["--hln-v5-accent-tint"] },
+        { role: "COOL", hue: meta.hues.cool, ink: meta.cool, fill: tokens["--hln-v5-cool-fill"], tint: tokens["--hln-v5-cool-tint"] },
+        { role: "WARM", hue: meta.hues.warm, ink: meta.warm, fill: tokens["--hln-v5-warm-fill"], tint: tokens["--hln-v5-warm-tint"] },
+      ]
+      readout.innerHTML = cells
+        .map(
+          (c) => `
+          <div class="hln-v5-stat">
+            <span class="hln-v5-ramp" style="height:18px">
+              <i class="hln-v5-ramp__cell" style="background:${c.tint}"></i>
+              <i class="hln-v5-ramp__cell" style="background:${c.ink}"></i>
+              <i class="hln-v5-ramp__cell" style="background:${c.fill}"></i>
+            </span>
+            <span class="hln-v5-stat__label">${c.role} · ${Math.round(c.hue)}° · ${worst(c.ink).toFixed(2)}:1</span>
+          </div>`,
+        )
+        .join("")
+    }
+
+    const minText = Math.min(
+      worst(tokens["--hln-ui-text"]),
+      worst(tokens["--hln-ui-text-muted"]),
+      worst(tokens["--hln-ui-text-faint"]),
+    )
+    v5SetText("#v5-solver-status", `最低文本对比度 ${minText.toFixed(2)}:1`)
+    v5SetText("#v5-solver-tokens", `${Object.keys(tokens).length} TOKENS · ${meta.modeLabel}`)
+  }
+
+  desk.querySelectorAll("[data-v5-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      v5Solver.mode = btn.dataset.v5Mode
+      desk.querySelectorAll("[data-v5-mode]").forEach((b) => {
+        b.dataset.active = String(b === btn)
+      })
+      renderSolver()
+    })
+  })
+
+  desk.querySelectorAll("[data-v5-polarity]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      v5Solver.polarity = btn.dataset.v5Polarity
+      desk.querySelectorAll("[data-v5-polarity]").forEach((b) => {
+        b.dataset.active = String(b === btn)
+      })
+      renderSolver()
+    })
+  })
+
+  const hueInput = document.querySelector("#v5-hue")
+  const chromaInput = document.querySelector("#v5-chroma")
+  if (hueInput) {
+    hueInput.addEventListener("input", () => {
+      v5Solver.baseHue = Number(hueInput.value)
+      v5SetText("#v5-hue-val", `${v5Solver.baseHue}°`)
+      api.setRangeFill(hueInput)
+      renderSolver()
+    })
+  }
+  if (chromaInput) {
+    chromaInput.addEventListener("input", () => {
+      v5Solver.chroma = Number(chromaInput.value)
+      v5SetText("#v5-chroma-val", v5Solver.chroma.toFixed(2))
+      api.setRangeFill(chromaInput)
+      renderSolver()
+    })
+  }
+
+  document.querySelector("#v5-apply-skin")?.addEventListener("click", () => {
+    const skin = api.createSkin({
+      id: "chord-live",
+      seed: { ...v5Solver, neutralChroma: v5Solver.polarity === "dark" ? 0.024 : 0.012 },
+    })
+    if (v5SkinDispose) v5SkinDispose()
+    v5SkinDispose = api.applySkin(skin)
+    v5SetText("#v5-skin-status", `皮肤已挂载 · ${Object.keys(skin.tokens).length} 令牌`)
+    syncV5ThemeBridge()
+    renderContrastTable()
+  })
+
+  document.querySelector("#v5-clear-skin")?.addEventListener("click", () => {
+    if (v5SkinDispose) {
+      v5SkinDispose()
+      v5SkinDispose = null
+    }
+    v5SetText("#v5-skin-status", "未挂载皮肤")
+    syncV5ThemeBridge()
+    renderContrastTable()
+  })
+
+  // ------------------------------------------------------------ 02 向量舞台
+  const stage = document.querySelector("#v5-vector-stage")
+  let motif = "rosette"
+  let draw = true
+  const params = {}
+
+  const syncParams = () => {
+    V5_MOTIF_PARAMS[motif].forEach((def, i) => {
+      const input = document.querySelector(`#v5-param-${i}`)
+      if (!input) return
+      if (input.dataset.motif !== motif) {
+        input.min = def.min
+        input.max = def.max
+        input.step = def.step
+        input.value = def.value
+        input.dataset.motif = motif
+        v5SetText(`#v5-param-label-${i}`, def.label)
+      }
+      params[def.key] = Number(input.value)
+      v5SetText(`#v5-param-val-${i}`, String(params[def.key]))
+      api.setRangeFill(input)
+    })
+  }
+
+  const mount = () => {
+    if (!stage) return
+    if (!v5StageController) {
+      v5StageController = api.mountChordStage(stage, { motif, params, draw })
+    } else {
+      v5StageController.update({ motif, params, draw })
+    }
+    const s = v5StageController.stats
+    v5SetText("#v5-kpi-paths", s.paths)
+    v5SetText("#v5-kpi-segments", s.segments)
+    v5SetText("#v5-kpi-length", s.length)
+    v5SetText("#v5-vec-caption", `${motif} · ${s.paths} paths · ${s.segments} segments`)
+  }
+
+  desk.querySelectorAll("[data-v5-motif]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      motif = btn.dataset.v5Motif
+      desk.querySelectorAll("[data-v5-motif]").forEach((b) => {
+        b.dataset.active = String(b === btn)
+      })
+      syncParams()
+      mount()
+    })
+  })
+
+  ;[0, 1, 2].forEach((i) => {
+    const input = document.querySelector(`#v5-param-${i}`)
+    if (!input) return
+    input.addEventListener("input", () => {
+      syncParams()
+      mount()
+    })
+  })
+
+  document.querySelector("#v5-replay-draw")?.addEventListener("click", () => {
+    v5StageController?.replay()
+  })
+
+  const drawToggle = document.querySelector("#v5-toggle-draw")
+  drawToggle?.addEventListener("click", () => {
+    draw = !draw
+    drawToggle.dataset.active = String(draw)
+    drawToggle.setAttribute("aria-pressed", String(draw))
+    drawToggle.textContent = draw ? "描绘：开" : "描绘：关"
+    mount()
+  })
+
+  // ------------------------------------------------------------ 03 平面组件
+  const renderContrastTable = () => {
+    const body = document.querySelector("#v5-contrast-table")
+    if (!body) return
+    const entry = api.registry.find((t) => t.id === root.dataset.hlnTheme) ?? api.registry[0]
+    const tokens = root.dataset.hlnSkin ? solve().tokens : entry.tokens
+    const surfaces = [
+      tokens["--hln-ui-bg-0"],
+      tokens["--hln-ui-bg-1"],
+      tokens["--hln-ui-bg-2"],
+      tokens["--hln-ui-bg-3"],
+      tokens["--hln-v5-accent-tint"],
+      tokens["--hln-v5-cool-tint"],
+      tokens["--hln-v5-warm-tint"],
+    ]
+    const rows = [
+      ["text", "正文", tokens["--hln-ui-text"]],
+      ["text-muted", "次要", tokens["--hln-ui-text-muted"]],
+      ["text-faint", "弱化", tokens["--hln-ui-text-faint"]],
+      ["accent", "主颜料", tokens["--hln-ui-accent"]],
+      ["cool", "冷颜料", tokens["--hln-ui-accent-cool"]],
+      ["warm", "暖颜料", tokens["--hln-ui-accent-warm"]],
+      ["success", "成功", tokens["--hln-ui-success"]],
+      ["danger", "危险", tokens["--hln-ui-danger"]],
+    ]
+    body.innerHTML = rows
+      .map(([name, role, hex]) => {
+        const min = Math.min(...surfaces.map((bg) => api.contrast(hex, bg)))
+        return `<tr><td><code>${name}</code></td><td>${role}</td><td data-num>${min.toFixed(2)}:1</td></tr>`
+      })
+      .join("")
+  }
+
+  desk.querySelectorAll(".hln-v5-switch").forEach((sw) => {
+    sw.addEventListener("click", () => {
+      const next = sw.getAttribute("aria-checked") !== "true"
+      sw.setAttribute("aria-checked", String(next))
+      sw.dataset.active = String(next)
+    })
+  })
+
+  const progress = document.querySelector("#v5-progress")
+  const progressRange = document.querySelector("#v5-progress-range")
+  const applyProgress = () => {
+    const value = Number(progressRange?.value ?? 14)
+    api.renderProgress(progress, value, 20)
+    v5SetText("#v5-progress-val", `${value} / 20`)
+    if (progressRange) api.setRangeFill(progressRange)
+  }
+  progressRange?.addEventListener("input", applyProgress)
+
+  api.bindTabs(desk)
+  api.bindRanges(desk)
+
+  // ------------------------------------------------------------ 04 动效实验台
+  const springGrid = document.querySelector("#v5-spring-grid")
+  if (springGrid) {
+    springGrid.innerHTML = ""
+    Object.values(api.springs).forEach((spec) => {
+      const { css, durationMs, points } = api.springLinear(spec)
+      const d = points
+        .map((p, i) => `${i === 0 ? "M" : "L"}${(p.t * 200).toFixed(2)} ${(90 - p.v * 60).toFixed(2)}`)
+        .join("")
+      const cell = document.createElement("div")
+      cell.className = "hln-v5-stack"
+      cell.innerHTML = `
+        <svg class="hln-v5-curve" viewBox="0 0 200 100" role="img" aria-label="${spec.label} 弹簧响应曲线">
+          <line x1="0" y1="30" x2="200" y2="30"></line>
+          <path pathLength="1" d="${d}"></path>
+        </svg>
+        <div class="hln-v5-row">
+          <span class="hln-v5-row__label">${spec.label}</span>
+          <span class="hln-v5-row__value">${durationMs}ms</span>
+        </div>
+        <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="outline" data-size="sm" data-v5-spring="${spec.id}">播放</button>
+      `
+      springGrid.append(cell)
+    })
+
+    springGrid.querySelectorAll("[data-v5-spring]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const spec = api.springs[btn.dataset.v5Spring]
+        const curve = btn.closest(".hln-v5-stack")?.querySelector(".hln-v5-curve")
+        if (!spec || !curve) return
+        const { css, durationMs } = api.springLinear(spec)
+        curve.animate(
+          [{ transform: "translateX(0)" }, { transform: "translateX(14px)" }, { transform: "translateX(0)" }],
+          { duration: durationMs, easing: css },
+        )
+      })
+    })
+  }
+
+  document.querySelector("#v5-motion-replay")?.addEventListener("click", () => {
+    api.playMotion(desk, "chord-settle", "panel")
+    api.playMotion(desk, "chord-rise", "item")
+    v5StageController?.replay()
+  })
+
+  const motionChip = document.querySelector("#v5-motion-status")
+  const syncMotionChip = () => {
+    if (motionChip) motionChip.textContent = motionQuery.matches ? "REDUCED-MOTION: ON" : "REDUCED-MOTION: OFF"
+  }
+  motionQuery.addEventListener?.("change", syncMotionChip)
+
+  // ------------------------------------------------------------ 05 插件架
+  const rack = document.querySelector("#v5-plugin-rack")
+  const manifests = [
+    {
+      api: "kalcirite.workbench/1",
+      id: "kalcirite.chord-stage",
+      displayName: "Chord Stage (Parametric Vector Motifs)",
+      version: "5.0.0",
+      entry: "styles/v5-plugins.bundle.js#mountChordStage",
+      capabilities: ["vector-motif", "path-draw", "parametric-geometry"],
+      surfaces: ["v5-vector-stage"],
+      hostCapabilities: ["theme-tokens", "reduced-motion"],
+    },
+    {
+      api: "kalcirite.workbench/1",
+      id: "kalcirite.chord-solver",
+      displayName: "Chord Palette Solver (OKLCH Harmony)",
+      version: "5.0.0",
+      entry: "styles/v5-plugins.bundle.js#solveChordPalette",
+      capabilities: ["oklch-harmony", "contrast-solve", "live-skin"],
+      surfaces: ["v5-solver-stage"],
+      hostCapabilities: ["theme-tokens", "skin-tokens"],
+    },
+    {
+      api: "kalcirite.workbench/1",
+      id: "kalcirite.chord-guard",
+      displayName: "Contract Guard (Zod)",
+      version: "5.0.0",
+      entry: "styles/v5-plugins.bundle.js#validatePluginManifest",
+      capabilities: ["manifest-validation", "skin-validation"],
+      surfaces: ["v5-plugin-rack"],
+      hostCapabilities: ["skin-tokens"],
+    },
+  ]
+
+  if (rack) {
+    rack.innerHTML = ""
+    let validCount = 0
+    manifests.forEach((m) => {
+      const check = plugins?.validatePluginManifest ? plugins.validatePluginManifest(m) : { success: true }
+      if (check.success) validCount++
+      const card = document.createElement("div")
+      card.className = "hln-v5-plugin-card"
+      card.dataset.ok = String(check.success)
+      card.innerHTML = `
+        <div class="hln-v5-plugin-card__head">
+          <span class="hln-v5-plugin-card__name">${m.displayName}</span>
+          <span class="hln-v5-chip" data-tone="${check.success ? "success" : "danger"}">${check.success ? "SCHEMA VALID" : "INVALID"}</span>
+        </div>
+        <div class="hln-v5-plugin-card__meta">
+          <span>${m.id}</span><span>v${m.version}</span><span>${m.entry}</span>
+        </div>
+      `
+      rack.append(card)
+    })
+    v5SetText("#v5-guard-status", `${validCount} / ${manifests.length} MANIFESTS VERIFIED`)
+    v5SetText("#v5-masthead-plugins", `PLUGINS ${manifests.length}/${manifests.length}`)
+  }
+
+  // 首次渲染
+  renderSolver()
+  syncParams()
+  mount()
+  applyProgress()
+  renderContrastTable()
+  syncMotionChip()
+  syncV5ThemeBridge()
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   bindControls()
   bindV4Controls()
+  bindV42Controls()
+  bindV43Controls()
+  bindV5Controls()
   initStochasticPointField()
   setUiVersion("v3")
   updateMotionStatus()

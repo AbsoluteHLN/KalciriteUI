@@ -1,0 +1,72 @@
+[
+  {
+    "api": "kalcirite.workbench/1",
+    "id": "kalcirite.chord-stage",
+    "displayName": "Chord Stage (Parametric Vector Motifs)",
+    "version": "5.0.0",
+    "description": "Generates rosette, lattice, contour and polar SVG motifs from numeric parameters and draws them on with stroke-dashoffset animation.",
+    "entry": "styles/v5-plugins.bundle.js#mountChordStage",
+    "capabilities": [
+      "vector-motif",
+      "path-draw",
+      "parametric-geometry"
+    ],
+    "surfaces": [
+      "v5-vector-stage"
+    ],
+    "hostCapabilities": [
+      "theme-tokens",
+      "reduced-motion"
+    ],
+    "metadata": {
+      "dependency": "none",
+      "kernel": "ui-source/v5/src/vector.js"
+    }
+  },
+  {
+    "api": "kalcirite.workbench/1",
+    "id": "kalcirite.chord-solver",
+    "displayName": "Chord Palette Solver (OKLCH Harmony)",
+    "version": "5.0.0",
+    "description": "Derives a full theme from one base hue plus a harmonic relation in OKLCH, solving every token against WCAG contrast targets.",
+    "entry": "styles/v5-plugins.bundle.js#solveChordPalette",
+    "capabilities": [
+      "oklch-harmony",
+      "contrast-solve",
+      "live-skin"
+    ],
+    "surfaces": [
+      "v5-solver-stage"
+    ],
+    "hostCapabilities": [
+      "theme-tokens",
+      "skin-tokens"
+    ],
+    "metadata": {
+      "dependency": "none",
+      "kernel": "ui-source/v5/src/palette.mjs"
+    }
+  },
+  {
+    "api": "kalcirite.workbench/1",
+    "id": "kalcirite.chord-guard",
+    "displayName": "Contract Guard (Zod)",
+    "version": "5.0.0",
+    "description": "Validates kalcirite.workbench/1 plugin manifests and v5 seed-based skin payloads at runtime using Zod.",
+    "entry": "styles/v5-plugins.bundle.js#validatePluginManifest",
+    "capabilities": [
+      "manifest-validation",
+      "skin-validation"
+    ],
+    "surfaces": [
+      "v5-plugin-rack"
+    ],
+    "hostCapabilities": [
+      "skin-tokens"
+    ],
+    "metadata": {
+      "dependency": "zod@4.4.3",
+      "cacheSource": "E:\\dependency-cache\\shared\\pnpm-virtual\\zod@4.4.3"
+    }
+  }
+]

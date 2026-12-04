@@ -1,0 +1,107 @@
+/* ProjectHLN UI System v5 "Chord" — 非颜色令牌 (tokens.css)
+
+   v5 的几何语言：全直角、零模糊、零阴影、零平滑渐变。
+   层级只由「色块 + 线宽 + 间距 + 字号」表达 —— 原则二「平面设计」。
+
+   本文件不含任何颜色值：颜色令牌全部由 build.mjs 调用 palette.mjs 推导，
+   写在 themes.css 里。 */
+
+:root,
+[data-hln-ui-root] {
+  /* 间距 */
+  --hln-ui-space-1: 4px;
+  --hln-ui-space-2: 8px;
+  --hln-ui-space-3: 12px;
+  --hln-ui-space-4: 16px;
+  --hln-ui-space-5: 24px;
+  --hln-ui-space-6: 32px;
+
+  /* 圆角：v5 全直角。pill 仅保留给状态胶囊（共享契约允许），组件默认不用。 */
+  --hln-ui-radius-xs: 0px;
+  --hln-ui-radius-sm: 0px;
+  --hln-ui-radius-md: 0px;
+  --hln-ui-radius-lg: 0px;
+  --hln-ui-radius-pill: 999px;
+
+  /* 线宽 —— 平面设计里唯一的「重量」单位 */
+  --hln-ui-hairline: 1px;
+  --hln-v5-stroke-hair: 1px;
+  --hln-v5-stroke-strong: 2px;
+  --hln-v5-stroke-heavy: 3px;
+
+  /* 尺寸 */
+  --hln-ui-topbar-height: 56px;
+  --hln-ui-control-height: 34px;
+  --hln-ui-field-height: 34px;
+  --hln-ui-content-gutter: 16px;
+  --hln-ui-drawer-width: 320px;
+  --hln-ui-scrollbar-size: 10px;
+  --hln-ui-resize-hit-size: 14px;
+
+  /* 深度：全部关闭 */
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: none;
+  --hln-ui-shadow-soft: none;
+  --hln-ui-shadow-sm: none;
+  --hln-ui-shadow-md: none;
+  --hln-ui-shadow-lg: none;
+  --hln-ui-button-shadow: none;
+  --hln-ui-bg-image: none;
+  --hln-ui-bg-size: auto;
+
+  /* 时长：弹簧自带时长，这里只给非弹簧过渡兜底 */
+  --hln-ui-duration-fast: 120ms;
+  --hln-ui-duration-standard: 220ms;
+  --hln-ui-duration-slow: 320ms;
+  --hln-ui-ease: var(--hln-v5-spring-snappy);
+  --hln-ui-ease-spring: var(--hln-v5-spring-bouncy);
+  --hln-ui-motion-stagger: 26ms;
+
+  /* 拉丁 × 中文成对字体栈 */
+  --hln-ui-font-cjk-hei: "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Hiragino Sans GB", "Source Han Sans SC", "Noto Sans SC", "Microsoft YaHei UI", "Microsoft YaHei";
+  --hln-ui-font-cjk-display: "Alibaba PuHuiTi 3.0", "HarmonyOS Sans SC", "MiSans", "OPPOSans", "PingFang SC", "Source Han Sans SC", "Noto Sans SC", "Microsoft YaHei UI";
+  --hln-ui-font-cjk-song: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STZhongsong", "FZNewShuSong-Z10S", "SimSun";
+  --hln-ui-font-cjk-kai: "LXGW WenKai", "LXGW WenKai Screen", "Kaiti SC", "STKaiti", "FangSong_GB2312", "KaiTi";
+  --hln-ui-font-cjk-mono: "Sarasa Mono SC", "Sarasa Term SC", "HarmonyOS Sans SC", "Source Han Sans Mono SC", "Noto Sans Mono CJK SC", "PingFang SC", "Microsoft YaHei UI";
+  --hln-ui-font-cjk-fangsong: "FZFSJW--GB1-0", "FangSong_GB2312", "STFangsong", "FangSong", "LXGW WenKai", "Noto Serif SC";
+
+  --hln-ui-font-cjk-active: var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-hei));
+  --hln-ui-cjk-tracking: 0.01em;
+  --hln-ui-cjk-heading-tracking: 0.02em;
+  --hln-ui-cjk-heading-weight: 700;
+
+  --hln-ui-font-geometric: "Space Grotesk", "Inter", "Helvetica Neue", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-hei)), sans-serif;
+  --hln-ui-font-neo-grotesque: "Inter", "Helvetica Neue", "Arial", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-hei)), sans-serif;
+  --hln-ui-font-editorial: "Optima", "Georgia", "Noto Serif SC", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-song)), serif;
+  --hln-ui-font-display: "Bahnschrift", "DIN Alternate", "Arial Narrow", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-display)), sans-serif;
+  --hln-ui-font-technical: "JetBrains Mono", "Cascadia Code", "SF Mono", "Consolas", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-mono)), monospace;
+  --hln-ui-font-label: "Inter", "Bahnschrift", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-hei)), sans-serif;
+  --hln-ui-font-fangsong: "Georgia", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-fangsong)), serif;
+
+  --hln-ui-font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-hei)), sans-serif;
+  --hln-ui-font-cyber-mono: "JetBrains Mono", "Share Tech Mono", "Cascadia Code", "Consolas", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-mono)), monospace;
+  --hln-ui-font-berlin: "Space Grotesk", "Bahnschrift", "Inter", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-kai)), sans-serif;
+  --hln-ui-font-condensed: "Bahnschrift Condensed", "Arial Narrow", "Roboto Condensed", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-display)), sans-serif;
+  --hln-ui-font-classic: "Palatino Linotype", "Book Antiqua", "Georgia", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-song)), serif;
+
+  --hln-ui-font-title: var(--hln-ui-font-geometric);
+  --hln-ui-font-form: var(--hln-ui-font-neo-grotesque);
+  --hln-ui-font-current: var(--hln-ui-font-geometric);
+}
+
+/* 字体模式（宿主字体矩阵使用） */
+[data-hln-font="geometric"] { --hln-ui-font-current: var(--hln-ui-font-geometric); }
+[data-hln-font="grotesque"] { --hln-ui-font-current: var(--hln-ui-font-neo-grotesque); }
+[data-hln-font="editorial"] { --hln-ui-font-current: var(--hln-ui-font-editorial); }
+[data-hln-font="display"]   { --hln-ui-font-current: var(--hln-ui-font-display); }
+[data-hln-font="technical"] { --hln-ui-font-current: var(--hln-ui-font-technical); }
+[data-hln-font="label"]     { --hln-ui-font-current: var(--hln-ui-font-label); }
+[data-hln-font="fangsong"]  { --hln-ui-font-current: var(--hln-ui-font-fangsong); }
+
+[data-hln-cjk-font="hei"]      { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-hei); font-size-adjust: from-font; }
+[data-hln-cjk-font="display"]  { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-display); font-size-adjust: from-font; }
+[data-hln-cjk-font="song"]     { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-song); font-size-adjust: from-font; }
+[data-hln-cjk-font="kai"]      { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-kai); font-size-adjust: from-font; }
+[data-hln-cjk-font="mono"]     { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-mono); font-size-adjust: from-font; }
+[data-hln-cjk-font="fangsong"] { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-fangsong); font-size-adjust: from-font; }
+[data-hln-cjk-font="auto"]     { --hln-ui-font-cjk-override: initial; font-size-adjust: from-font; }

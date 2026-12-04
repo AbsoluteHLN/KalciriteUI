@@ -1,0 +1,71 @@
+[
+  {
+    "api": "kalcirite.workbench/1",
+    "id": "kalcirite.vector-atlas",
+    "displayName": "Vector Atlas (D3 Parametric Canvas)",
+    "version": "4.3.0",
+    "description": "Interactive D3.js force-topology, polar locus, and harmonic Bezier vector renderer bound to --hln-ui-accent tokens.",
+    "entry": "styles/v43-plugins.bundle.js#mountVectorAtlas",
+    "capabilities": [
+      "vector-topology",
+      "polar-locus",
+      "rose-spectrum",
+      "harmonic-bezier"
+    ],
+    "surfaces": [
+      "v43-vector-stage"
+    ],
+    "hostCapabilities": [
+      "theme-tokens",
+      "reduced-motion"
+    ],
+    "metadata": {
+      "dependency": "d3@7.9.0",
+      "cacheSource": "E:\\dependency-cache\\pnpm\\vstore\\d3@7.9.0"
+    }
+  },
+  {
+    "api": "kalcirite.workbench/1",
+    "id": "kalcirite.editorial-brief",
+    "displayName": "Editorial Brief (Marked + KaTeX)",
+    "version": "4.3.0",
+    "description": "Live Markdown and MathML LaTeX specification renderer for bilingual technical briefings.",
+    "entry": "styles/v43-plugins.bundle.js#renderEditorialBrief",
+    "capabilities": [
+      "markdown-render",
+      "katex-mathml"
+    ],
+    "surfaces": [
+      "v43-brief-preview"
+    ],
+    "hostCapabilities": [
+      "theme-tokens"
+    ],
+    "metadata": {
+      "dependency": "marked@16.4.2, katex@0.16.47",
+      "cacheSource": "E:\\dependency-cache\\pnpm\\vstore"
+    }
+  },
+  {
+    "api": "kalcirite.workbench/1",
+    "id": "kalcirite.plugin-registry",
+    "displayName": "Schema Guard & Skin Validator (Zod)",
+    "version": "4.3.0",
+    "description": "Validates kalcirite.workbench/1 plugin manifests and custom skin token payloads at runtime using Zod.",
+    "entry": "styles/v43-plugins.bundle.js#validatePluginManifest",
+    "capabilities": [
+      "manifest-validation",
+      "skin-validation"
+    ],
+    "surfaces": [
+      "v43-plugin-rack"
+    ],
+    "hostCapabilities": [
+      "skin-tokens"
+    ],
+    "metadata": {
+      "dependency": "zod@4.4.3",
+      "cacheSource": "E:\\dependency-cache\\shared\\pnpm-virtual\\zod@4.4.3"
+    }
+  }
+]

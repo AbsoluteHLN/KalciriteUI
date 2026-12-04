@@ -1,0 +1,358 @@
+/* ProjectHLN UI System v4.3 - Vector Construct Themes (themes.css)
+   14 curated 3-pigment color-card themes across industrial, cyber-noir, mineral,
+   Bauhaus, Risograph, Klein, Matcha, Kyoto indigo, and editorial worlds.
+   Every text tier and 3-pigment pair clears WCAG AA (>= 4.5:1) against raw AND composited surfaces. */
+
+/* === DARK COLOR CARDS (01-07) === */
+
+/* 01. construct-endfield · 终末地工业 Endfield (Default) */
+[data-hln-theme="construct-endfield"],
+[data-hln-ui-root][data-hln-theme="construct-endfield"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #090c10;
+  --hln-ui-bg-1: #12171f;
+  --hln-ui-bg-2: #19202b;
+  --hln-ui-panel-bg: #12171f;
+  --hln-ui-text: #edf2f7;
+  --hln-ui-text-muted: #9aa6b8;
+  --hln-ui-text-faint: #919fb2;
+  --hln-ui-line: #273542;
+  --hln-ui-line-strong: #3d5266;
+  --hln-ui-accent: #f2cb05;
+  --hln-ui-accent-cool: #38d9f5;
+  --hln-ui-accent-warm: #ff8c42;
+  --hln-ui-on-accent: #090c10;
+  --hln-ui-focus: #f2cb05;
+  --hln-ui-success: #3be898;
+  --hln-ui-warning: #f2cb05;
+  --hln-ui-danger: #ff5e6c;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(0, 0, 0, 0.38);
+}
+
+/* 02. construct-rhodes · 罗德岛终端 Rhodes */
+[data-hln-theme="construct-rhodes"],
+[data-hln-ui-root][data-hln-theme="construct-rhodes"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #0b1116;
+  --hln-ui-bg-1: #131c24;
+  --hln-ui-bg-2: #1a2631;
+  --hln-ui-panel-bg: #131c24;
+  --hln-ui-text: #e8f3f8;
+  --hln-ui-text-muted: #93aebf;
+  --hln-ui-text-faint: #8ba6b8;
+  --hln-ui-line: #283846;
+  --hln-ui-line-strong: #3e576d;
+  --hln-ui-accent: #2de2e6;
+  --hln-ui-accent-cool: #6ca8ff;
+  --hln-ui-accent-warm: #ff7b7b;
+  --hln-ui-on-accent: #071418;
+  --hln-ui-focus: #2de2e6;
+  --hln-ui-success: #42e695;
+  --hln-ui-warning: #f5b841;
+  --hln-ui-danger: #ff6b81;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(0, 0, 0, 0.38);
+}
+
+/* 03. construct-neon-noir · 霓虹黑色电影 Neon Noir */
+[data-hln-theme="construct-neon-noir"],
+[data-hln-ui-root][data-hln-theme="construct-neon-noir"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #0c0a14;
+  --hln-ui-bg-1: #151224;
+  --hln-ui-bg-2: #1e1a33;
+  --hln-ui-panel-bg: #151224;
+  --hln-ui-text: #f3efff;
+  --hln-ui-text-muted: #aca3cf;
+  --hln-ui-text-faint: #948abc;
+  --hln-ui-line: #2e274d;
+  --hln-ui-line-strong: #4a3f7a;
+  --hln-ui-accent: #ff3d9a;
+  --hln-ui-accent-cool: #42f2f5;
+  --hln-ui-accent-warm: #ffd166;
+  --hln-ui-on-accent: #14050e;
+  --hln-ui-focus: #ff3d9a;
+  --hln-ui-success: #3be8a4;
+  --hln-ui-warning: #ffd166;
+  --hln-ui-danger: #ff5c77;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(255, 61, 154, 0.18);
+}
+
+/* 04. construct-cyber-lime · 酸性机能 Cyber Lime */
+[data-hln-theme="construct-cyber-lime"],
+[data-hln-ui-root][data-hln-theme="construct-cyber-lime"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #0b0f0a;
+  --hln-ui-bg-1: #141a12;
+  --hln-ui-bg-2: #1c2419;
+  --hln-ui-panel-bg: #141a12;
+  --hln-ui-text: #eef5eb;
+  --hln-ui-text-muted: #9cb096;
+  --hln-ui-text-faint: #92a78b;
+  --hln-ui-line: #2a3626;
+  --hln-ui-line-strong: #43573c;
+  --hln-ui-accent: #c2ff33;
+  --hln-ui-accent-cool: #38e8d9;
+  --hln-ui-accent-warm: #ff8f40;
+  --hln-ui-on-accent: #0b1104;
+  --hln-ui-focus: #c2ff33;
+  --hln-ui-success: #72f56e;
+  --hln-ui-warning: #f2cb05;
+  --hln-ui-danger: #ff6464;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(0, 0, 0, 0.42);
+}
+
+/* 05. construct-obsidian-copper · 黑曜石赤铜 Obsidian Copper */
+[data-hln-theme="construct-obsidian-copper"],
+[data-hln-ui-root][data-hln-theme="construct-obsidian-copper"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #100c0b;
+  --hln-ui-bg-1: #1a1412;
+  --hln-ui-bg-2: #241c19;
+  --hln-ui-panel-bg: #1a1412;
+  --hln-ui-text: #f7eee9;
+  --hln-ui-text-muted: #bda69d;
+  --hln-ui-text-faint: #ab9289;
+  --hln-ui-line: #362924;
+  --hln-ui-line-strong: #544038;
+  --hln-ui-accent: #f59e6c;
+  --hln-ui-accent-cool: #5ce1e6;
+  --hln-ui-accent-warm: #f5cb5c;
+  --hln-ui-on-accent: #160a05;
+  --hln-ui-focus: #f59e6c;
+  --hln-ui-success: #5ce09e;
+  --hln-ui-warning: #f5b942;
+  --hln-ui-danger: #ff6e6e;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(0, 0, 0, 0.42);
+}
+
+/* 06. construct-deep-aegir · 深海阿戈尔 Aegir */
+[data-hln-theme="construct-deep-aegir"],
+[data-hln-ui-root][data-hln-theme="construct-deep-aegir"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #071318;
+  --hln-ui-bg-1: #0e1f26;
+  --hln-ui-bg-2: #152b35;
+  --hln-ui-panel-bg: #0e1f26;
+  --hln-ui-text: #e6f5f8;
+  --hln-ui-text-muted: #8eb2bd;
+  --hln-ui-text-faint: #89abb7;
+  --hln-ui-line: #1d3c47;
+  --hln-ui-line-strong: #2f5b6b;
+  --hln-ui-accent: #2ee6b8;
+  --hln-ui-accent-cool: #6eb5ff;
+  --hln-ui-accent-warm: #f5b841;
+  --hln-ui-on-accent: #051713;
+  --hln-ui-focus: #2ee6b8;
+  --hln-ui-success: #2ee6b8;
+  --hln-ui-warning: #f5b841;
+  --hln-ui-danger: #ff6b6b;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(0, 0, 0, 0.42);
+}
+
+/* 07. construct-babel-violet · 巴别塔虚空 Babel */
+[data-hln-theme="construct-babel-violet"],
+[data-hln-ui-root][data-hln-theme="construct-babel-violet"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #0d0b14;
+  --hln-ui-bg-1: #171322;
+  --hln-ui-bg-2: #211c30;
+  --hln-ui-panel-bg: #171322;
+  --hln-ui-text: #f2eeff;
+  --hln-ui-text-muted: #aca1cc;
+  --hln-ui-text-faint: #9b90bd;
+  --hln-ui-line: #2e2642;
+  --hln-ui-line-strong: #473b66;
+  --hln-ui-accent: #c490ff;
+  --hln-ui-accent-cool: #56e0d8;
+  --hln-ui-accent-warm: #ff9b71;
+  --hln-ui-on-accent: #10081c;
+  --hln-ui-focus: #c490ff;
+  --hln-ui-success: #4ade80;
+  --hln-ui-warning: #f5c451;
+  --hln-ui-danger: #ff6e85;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(0, 0, 0, 0.42);
+}
+
+/* === LIGHT & EDITORIAL COLOR CARDS (08-14) === */
+
+/* 08. construct-bauhaus · 包豪斯三原色 Bauhaus */
+[data-hln-theme="construct-bauhaus"],
+[data-hln-ui-root][data-hln-theme="construct-bauhaus"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #f6f2e9;
+  --hln-ui-bg-1: #fffdf7;
+  --hln-ui-bg-2: #ede6d6;
+  --hln-ui-panel-bg: #fffdf7;
+  --hln-ui-text: #141414;
+  --hln-ui-text-muted: #4d4942;
+  --hln-ui-text-faint: #58534b;
+  --hln-ui-line: #cfc5b0;
+  --hln-ui-line-strong: #1c1b18;
+  --hln-ui-accent: #9e1c16;
+  --hln-ui-accent-cool: #134c9c;
+  --hln-ui-accent-warm: #734e00;
+  --hln-ui-on-accent: #ffffff;
+  --hln-ui-focus: #9e1c16;
+  --hln-ui-success: #136b41;
+  --hln-ui-warning: #734e00;
+  --hln-ui-danger: #9e1c16;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 4px 4px 0 rgba(20, 20, 20, 0.08);
+}
+
+/* 09. construct-matcha-clay · 抹茶陶土 Matcha Clay */
+[data-hln-theme="construct-matcha-clay"],
+[data-hln-ui-root][data-hln-theme="construct-matcha-clay"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #f2f3ec;
+  --hln-ui-bg-1: #fafbf6;
+  --hln-ui-bg-2: #e6e8dc;
+  --hln-ui-panel-bg: #fafbf6;
+  --hln-ui-text: #1d241c;
+  --hln-ui-text-muted: #4b5748;
+  --hln-ui-text-faint: #515e4d;
+  --hln-ui-line: #cbd0be;
+  --hln-ui-line-strong: #8e997e;
+  --hln-ui-accent: #28663d;
+  --hln-ui-accent-cool: #245c73;
+  --hln-ui-accent-warm: #9c4727;
+  --hln-ui-on-accent: #ffffff;
+  --hln-ui-focus: #28663d;
+  --hln-ui-success: #28663d;
+  --hln-ui-warning: #87590a;
+  --hln-ui-danger: #b52d26;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(16, 23, 43, 0.08);
+}
+
+/* 10. construct-klein-ivory · 克莱因象牙 Klein Ivory */
+[data-hln-theme="construct-klein-ivory"],
+[data-hln-ui-root][data-hln-theme="construct-klein-ivory"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #f4f6fb;
+  --hln-ui-bg-1: #ffffff;
+  --hln-ui-bg-2: #e6ebf6;
+  --hln-ui-panel-bg: #ffffff;
+  --hln-ui-text: #10172b;
+  --hln-ui-text-muted: #44506e;
+  --hln-ui-text-faint: #4a5675;
+  --hln-ui-line: #c7d1e6;
+  --hln-ui-line-strong: #4e669c;
+  --hln-ui-accent: #0037b8;
+  --hln-ui-accent-cool: #096678;
+  --hln-ui-accent-warm: #ad3e12;
+  --hln-ui-on-accent: #ffffff;
+  --hln-ui-focus: #0037b8;
+  --hln-ui-success: #0f6e49;
+  --hln-ui-warning: #8a5600;
+  --hln-ui-danger: #b82334;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(0, 55, 184, 0.10);
+}
+
+/* 11. construct-risograph · 孔版印刷 Risograph */
+[data-hln-theme="construct-risograph"],
+[data-hln-ui-root][data-hln-theme="construct-risograph"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #fbf7f0;
+  --hln-ui-bg-1: #ffffff;
+  --hln-ui-bg-2: #f2ebe0;
+  --hln-ui-panel-bg: #ffffff;
+  --hln-ui-text: #191825;
+  --hln-ui-text-muted: #4d4b5e;
+  --hln-ui-text-faint: #585569;
+  --hln-ui-line: #d9cfc0;
+  --hln-ui-line-strong: #6c6782;
+  --hln-ui-accent: #a81450;
+  --hln-ui-accent-cool: #0e5ba8;
+  --hln-ui-accent-warm: #0c6e58;
+  --hln-ui-on-accent: #ffffff;
+  --hln-ui-focus: #a81450;
+  --hln-ui-success: #0c6e58;
+  --hln-ui-warning: #8f5400;
+  --hln-ui-danger: #a81450;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(168, 20, 80, 0.11);
+}
+
+/* 12. construct-rhine-lab · 莱茵生命 Rhine Lab */
+[data-hln-theme="construct-rhine-lab"],
+[data-hln-ui-root][data-hln-theme="construct-rhine-lab"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #f2f6f5;
+  --hln-ui-bg-1: #fcfefd;
+  --hln-ui-bg-2: #e5ecea;
+  --hln-ui-panel-bg: #fcfefd;
+  --hln-ui-text: #10211d;
+  --hln-ui-text-muted: #435c56;
+  --hln-ui-text-faint: #465f59;
+  --hln-ui-line: #c4d5d0;
+  --hln-ui-line-strong: #6e8c84;
+  --hln-ui-accent: #0a624a;
+  --hln-ui-accent-cool: #1d58b8;
+  --hln-ui-accent-warm: #9e490e;
+  --hln-ui-on-accent: #ffffff;
+  --hln-ui-focus: #0a624a;
+  --hln-ui-success: #0d6e43;
+  --hln-ui-warning: #875907;
+  --hln-ui-danger: #b82735;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(16, 23, 43, 0.08);
+}
+
+/* 13. construct-kyoto-indigo · 京蓝和纸 Kyoto Indigo */
+[data-hln-theme="construct-kyoto-indigo"],
+[data-hln-ui-root][data-hln-theme="construct-kyoto-indigo"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #f4f5f0;
+  --hln-ui-bg-1: #fcfcfa;
+  --hln-ui-bg-2: #e8eae1;
+  --hln-ui-panel-bg: #fcfcfa;
+  --hln-ui-text: #181d27;
+  --hln-ui-text-muted: #495263;
+  --hln-ui-text-faint: #4e5769;
+  --hln-ui-line: #ccd0c5;
+  --hln-ui-line-strong: #586478;
+  --hln-ui-accent: #23447d;
+  --hln-ui-accent-cool: #12696b;
+  --hln-ui-accent-warm: #a63d2b;
+  --hln-ui-on-accent: #ffffff;
+  --hln-ui-focus: #23447d;
+  --hln-ui-success: #1d6b47;
+  --hln-ui-warning: #855805;
+  --hln-ui-danger: #ad2b2b;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(16, 23, 43, 0.08);
+}
+
+/* 14. construct-sandstone · 拉特兰砂岩 Sandstone */
+[data-hln-theme="construct-sandstone"],
+[data-hln-ui-root][data-hln-theme="construct-sandstone"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #f8f4ec;
+  --hln-ui-bg-1: #fffdf9;
+  --hln-ui-bg-2: #ede5d7;
+  --hln-ui-panel-bg: #fffdf9;
+  --hln-ui-text: #241d15;
+  --hln-ui-text-muted: #594d3f;
+  --hln-ui-text-faint: #5e5243;
+  --hln-ui-line: #d8ccb8;
+  --hln-ui-line-strong: #7d6d58;
+  --hln-ui-accent: #854d07;
+  --hln-ui-accent-cool: #24578a;
+  --hln-ui-accent-warm: #963526;
+  --hln-ui-on-accent: #ffffff;
+  --hln-ui-focus: #854d07;
+  --hln-ui-success: #186b42;
+  --hln-ui-warning: #854d07;
+  --hln-ui-danger: #b02727;
+  --hln-ui-blur: 0px;
+  --hln-ui-shadow: 3px 3px 0 rgba(16, 23, 43, 0.08);
+}

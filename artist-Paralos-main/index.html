@@ -128,6 +128,9 @@
               <button type="button" class="version-btn" data-ui-version="v3.5" data-active="false" aria-checked="false" role="radio">v3.5 Algorithmic</button>
               <button type="button" class="version-btn" data-ui-version="v3.8" data-active="false" aria-checked="false" role="radio">v3.8 Cosmic Lens</button>
               <button type="button" class="version-btn" data-ui-version="v4" data-active="false" aria-checked="false" role="radio">v4 Folio</button>
+              <button type="button" class="version-btn" data-ui-version="v4.2" data-active="false" aria-checked="false" role="radio">v4.2 Atelier</button>
+              <button type="button" class="version-btn" data-ui-version="v4.3" data-active="false" aria-checked="false" role="radio">v4.3 Construct</button>
+              <button type="button" class="version-btn" data-ui-version="v5" data-active="false" aria-checked="false" role="radio">v5 Chord</button>
             </div>
             <button class="icon-button" data-hln-ui-control data-hln-motion="control" type="button" aria-label="Tactical Grid" id="btn-toggle-grid">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg>
@@ -1746,6 +1749,529 @@
         </div>
 
         <!-- ==================================================================
+             v4.3 VECTOR CONSTRUCT — Endfield × Swiss Graphic × D3/Marked/KaTeX/Zod
+             ================================================================== -->
+        <div class="hln-v43-desk" id="demo-layout-v43" data-showcase-view="v43" data-hln-ui-scroll>
+          <header class="hln-v43-masthead" data-hln-ui-bar>
+            <span class="hln-v43-masthead__stamp" aria-hidden="true">VC·4.3</span>
+            <div class="hln-v43-masthead__titles">
+              <span class="hln-v43-masthead__poster-num" aria-hidden="true">4.3</span>
+              <div>
+                <h2 class="hln-v43-masthead__title">矢量平面与色卡工坊 · VECTOR CONSTRUCT</h2>
+                <div class="hln-v43-masthead__kicker">14 THREE-PIGMENT COLOR CARDS × 7×9 BUTTON PRESETS × 7 PANEL SURFACES</div>
+              </div>
+            </div>
+            <div class="hln-v43-masthead__right">
+              <span class="hln-v43-tag" data-tone="accent" id="v43-masthead-theme">ENDFIELD // #F2CB05</span>
+              <span class="hln-v43-tag" id="v43-masthead-preset">PANEL: TACTICAL</span>
+              <span class="hln-v43-tag" data-tone="success" id="v43-masthead-plugins">PLUGINS 3/3</span>
+            </div>
+          </header>
+          <div class="hln-v43-hazard" aria-hidden="true"></div>
+
+          <div class="hln-v43-swatch-strip" id="v43-palette-strip" role="group" aria-label="v4.3 Color Cards">
+            <span class="hln-v43-strip-label">COLOR CARDS (14)</span>
+          </div>
+          <div class="hln-v43-swatch-strip" id="v43-panel-preset-bar" role="group" aria-label="Panel Surface Presets">
+            <span class="hln-v43-strip-label">PANEL PRESETS (7)</span>
+            <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-v43-panel-preset="tactical-bracket" data-active="true">战术括号 Tactical</button>
+            <button type="button" data-hln-ui-control data-btn-shape="sharp" data-v43-panel-preset="swiss-editorial">瑞士版式 Swiss</button>
+            <button type="button" data-hln-ui-control data-btn-shape="bevel" data-v43-panel-preset="vector-frame">矢量双框 Vector</button>
+            <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-v43-panel-preset="chamfer-hull">切角装甲 Hull</button>
+            <button type="button" data-hln-ui-control data-btn-shape="soft" data-v43-panel-preset="tactile-paper">版画硬影 Paper</button>
+            <button type="button" data-hln-ui-control data-btn-shape="tag-cut" data-v43-panel-preset="neon-stripe">霓虹侧条 Neon</button>
+            <button type="button" data-hln-ui-control data-btn-shape="bracket" data-v43-panel-preset="blueprint-wire">蓝图线框 Blueprint</button>
+          </div>
+
+          <div class="hln-v43-cols">
+            <!-- Column 1: D3 Parametric Vector Atlas -->
+            <section class="hln-v43-col">
+              <article class="hln-v43-plate" data-hln-ui-surface="panel" data-hln-motion="panel">
+                <header class="hln-v43-plate__head">
+                  <div class="hln-v43-plate__lead">
+                    <span class="hln-v43-num">01</span>
+                    <h3 class="hln-v43-plate__title">矢量图元与拓扑画布 · D3 Vector Atlas</h3>
+                  </div>
+                  <span class="hln-v43-tag" data-tone="accent">d3@7.9.0</span>
+                </header>
+                <div class="hln-v43-plate__body">
+                  <div class="hln-v43-mode-bar" role="group" aria-label="Vector visualization mode">
+                    <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-v43-vec-mode="topology" data-active="true">力导拓扑 Topology</button>
+                    <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-v43-vec-mode="polar">极坐标 Polar</button>
+                    <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-v43-vec-mode="rose">玫瑰频谱 Rose</button>
+                    <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-v43-vec-mode="harmonic">谐波样条 Harmonic</button>
+                  </div>
+
+                  <div class="hln-v43-stage" id="v43-vector-stage" aria-label="Interactive D3 vector canvas"></div>
+
+                  <div class="hln-v43-telemetry-strip">
+                    <div class="hln-v43-kpi">
+                      <small>NODES</small>
+                      <strong id="v43-kpi-nodes">11</strong>
+                    </div>
+                    <div class="hln-v43-kpi">
+                      <small>EDGES</small>
+                      <strong id="v43-kpi-edges">20</strong>
+                    </div>
+                    <div class="hln-v43-kpi">
+                      <small>BASIS</small>
+                      <strong id="v43-kpi-basis">D3 FORCE</strong>
+                    </div>
+                  </div>
+
+                  <div class="hln-v43-sliders">
+                    <div>
+                      <div class="hln-v43-slider-head">
+                        <label for="v43-slider-coupling">耦合密度 · COUPLING</label>
+                        <span id="v43-coupling-val">62%</span>
+                      </div>
+                      <input type="range" class="hln-v43-range" id="v43-slider-coupling" min="15" max="95" value="62" />
+                    </div>
+                    <div>
+                      <div class="hln-v43-slider-head">
+                        <label for="v43-slider-phase">相位角 · PHASE (θ)</label>
+                        <span id="v43-phase-val">45°</span>
+                      </div>
+                      <input type="range" class="hln-v43-range" id="v43-slider-phase" min="15" max="330" value="45" />
+                    </div>
+                  </div>
+                </div>
+                <footer class="hln-v43-plate__foot">
+                  <span>拖拽节点可实时扰动拓扑</span>
+                  <span>PLUGIN: kalcirite.vector-atlas</span>
+                </footer>
+              </article>
+            </section>
+
+            <!-- Column 2: Marked + KaTeX Editorial Brief & Tactical Controls -->
+            <section class="hln-v43-col">
+              <article class="hln-v43-plate" data-hln-ui-surface="panel" data-hln-motion="panel">
+                <header class="hln-v43-plate__head">
+                  <div class="hln-v43-plate__lead">
+                    <span class="hln-v43-num">02</span>
+                    <h3 class="hln-v43-plate__title">富排版简报与战术控件 · Brief</h3>
+                  </div>
+                  <span class="hln-v43-tag">marked + katex</span>
+                </header>
+                <div class="hln-v43-plate__body">
+                  <div class="hln-v43-preset-row">
+                    <button type="button" data-hln-ui-control data-shape="bracket" data-v43-brief-preset="endfield" data-active="true">终末地规范</button>
+                    <button type="button" data-hln-ui-control data-shape="bracket" data-v43-brief-preset="affine">仿射矩阵公式</button>
+                    <button type="button" data-hln-ui-control data-shape="bracket" data-v43-brief-preset="swiss">瑞士栅格律</button>
+                  </div>
+
+                  <textarea class="hln-v43-brief-input" id="v43-brief-input" data-hln-ui-field aria-label="Markdown and LaTeX source">### EF-4.3 // 矢量平面指令
+- **几何切角**：$\theta = 45^\circ$ 工业倒角与角标视准线
+- **仿射投影**：$$M(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}, \quad \det(M)=1$$
+修改此处文本可实时重渲染上方公式与 Markdown。</textarea>
+
+                  <div class="hln-v43-brief-preview" id="v43-brief-preview" aria-live="polite"></div>
+                </div>
+                <footer class="hln-v43-plate__foot">
+                  <span>MATHML ZERO-FONT MODE</span>
+                  <span>PLUGIN: kalcirite.editorial-brief</span>
+                </footer>
+              </article>
+
+              <article class="hln-v43-plate" data-hln-ui-surface="panel" data-hln-motion="panel">
+                <header class="hln-v43-plate__head">
+                  <div class="hln-v43-plate__lead">
+                    <span class="hln-v43-num">2B</span>
+                    <h3 class="hln-v43-plate__title">按钮预设矩阵实验室 · Button Preset Lab</h3>
+                  </div>
+                  <span class="hln-v43-tag" data-tone="accent" id="v43-ctrl-status">SHAPE: CHAMFER</span>
+                </header>
+                <div class="hln-v43-plate__body">
+                  <div class="hln-v43-preset-lab">
+                    <div class="hln-v43-preset-row" role="group" aria-label="Button Geometry Presets">
+                      <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-v43-shape-pick="chamfer" data-active="true">切角 Chamfer</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="bracket" data-v43-shape-pick="bracket">括弧 Bracket</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="pill" data-v43-shape-pick="pill">胶囊 Pill</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="soft" data-v43-shape-pick="soft">柔角 Soft</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="sharp" data-v43-shape-pick="sharp">直角 Sharp</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="tag-cut" data-v43-shape-pick="tag-cut">燕尾 Tag-Cut</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="bevel" data-v43-shape-pick="bevel">八角 Bevel</button>
+                    </div>
+                    <div class="hln-v43-btn-gallery" id="v43-btn-gallery">
+                      <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-variant="accent" id="v43-btn-deploy">主色 Accent</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-variant="cool" id="v43-btn-pulse">冷色 Cool</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-variant="tertiary" id="v43-btn-warm">暖色 Warm</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-variant="gradient" id="v43-btn-gradient">渐变 Gradient</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-variant="outline" id="v43-btn-outline">描边 Outline</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-variant="wire" id="v43-btn-wire">双线 Wire</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-variant="wash" id="v43-btn-wash">浅染 Wash</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-variant="ghost" id="v43-btn-bracket">幽灵 Ghost</button>
+                      <button type="button" data-hln-ui-control data-btn-shape="chamfer" data-variant="danger" id="v43-btn-abort">警戒 Reset</button>
+                    </div>
+                  </div>
+                  <div class="hln-v43-split" id="v43-split-box">
+                    <span id="v43-split-left">SECTOR A · 60%</span>
+                    <div data-hln-ui-resize-handle="vertical" id="v43-split-handle" role="separator" tabindex="0" aria-label="调整战术分栏比例"></div>
+                    <span id="v43-split-right" style="text-align:right; color:var(--hln-ui-accent-cool)">SECTOR B · 40%</span>
+                  </div>
+                </div>
+              </article>
+            </section>
+
+            <!-- Column 3: Swiss Poster Card & Zod Plugin Registry -->
+            <section class="hln-v43-col">
+              <article class="hln-v43-poster" data-hln-motion="panel">
+                <div class="hln-v43-poster__hero">
+                  <div class="hln-v43-poster__big">4.3</div>
+                  <div class="hln-v43-poster__sub">
+                    <div>THREE-PIGMENT SPEC</div>
+                    <div>DARK · ART · EDITORIAL CARDS</div>
+                    <div>DEP CACHE: E:\dependency-cache</div>
+                  </div>
+                </div>
+
+                <div class="hln-v43-poster__blocks">
+                  <div class="hln-v43-swatch-block">
+                    <div class="hln-v43-swatch-bar hln-v43-swatch-bar--accent"></div>
+                    <span id="v43-poster-accent">ACCENT #F2CB05</span>
+                  </div>
+                  <div class="hln-v43-swatch-block">
+                    <div class="hln-v43-swatch-bar hln-v43-swatch-bar--cool"></div>
+                    <span id="v43-poster-cool">COOL #38D9F5</span>
+                  </div>
+                  <div class="hln-v43-swatch-block">
+                    <div class="hln-v43-swatch-bar hln-v43-swatch-bar--warm"></div>
+                    <span id="v43-poster-warm">WARM #FF8C42</span>
+                  </div>
+                </div>
+
+                <div class="hln-v43-hazard" aria-hidden="true"></div>
+              </article>
+
+              <article class="hln-v43-plate" data-hln-ui-surface="panel" data-hln-motion="panel">
+                <header class="hln-v43-plate__head">
+                  <div class="hln-v43-plate__lead">
+                    <span class="hln-v43-num">03</span>
+                    <h3 class="hln-v43-plate__title">插件契约仓 · kalcirite.workbench/1</h3>
+                  </div>
+                  <span class="hln-v43-tag" data-tone="success">zod@4.4.3</span>
+                </header>
+                <div class="hln-v43-plate__body">
+                  <div class="hln-v43-plugin-list" id="v43-plugin-rack"></div>
+                </div>
+                <footer class="hln-v43-plate__foot">
+                  <span id="v43-zod-status">3 / 3 MANIFESTS ZOD-VERIFIED</span>
+                  <span>NO LOCAL NODE_MODULES</span>
+                </footer>
+              </article>
+            </section>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             v5 CHORD — 向量为形 · 平面为体 · 和弦为色
+             ================================================================== -->
+        <div class="hln-v5-desk" id="demo-layout-v5" data-showcase-view="v5" data-hln-ui-scroll>
+          <header class="hln-v5-masthead" data-hln-ui-bar>
+            <span class="hln-v5-masthead__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path pathLength="1" d="M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM3.5 8.9L20.5 15.1"/></svg>
+            </span>
+            <div class="hln-v5-masthead__titles">
+              <h2 class="hln-v5-masthead__title">弦 · 和弦 —— 向量为形 / 平面为体 / 和弦为色</h2>
+              <div class="hln-v5-masthead__kicker">8 HARMONIC THEMES × 4 VECTOR MOTIFS × 4 SPRINGS</div>
+            </div>
+            <div class="hln-v5-masthead__right">
+              <span class="hln-v5-chip" data-tone="accent" id="v5-masthead-theme">chord-triad-cobalt</span>
+              <span class="hln-v5-chip" id="v5-masthead-mode">TRIAD · 255°</span>
+              <span class="hln-v5-chip" id="v5-masthead-polarity">LIGHT</span>
+              <span class="hln-v5-chip" data-tone="success" id="v5-masthead-plugins">PLUGINS 3/3</span>
+            </div>
+          </header>
+
+          <div class="hln-v5-strip">
+            <span class="hln-v5-strip__label">RAMP</span>
+            <div class="hln-v5-ramp" style="flex: 1 1 320px" aria-label="当前主题色阶">
+              <i class="hln-v5-ramp__cell" data-role="bg"></i>
+              <i class="hln-v5-ramp__cell" data-role="bg1"></i>
+              <i class="hln-v5-ramp__cell" data-role="bg2"></i>
+              <i class="hln-v5-ramp__cell" data-role="bg3"></i>
+              <i class="hln-v5-ramp__cell" data-role="line"></i>
+              <i class="hln-v5-ramp__cell" data-role="line-strong"></i>
+              <i class="hln-v5-ramp__cell" data-role="text"></i>
+              <i class="hln-v5-ramp__cell" data-role="text-muted"></i>
+              <i class="hln-v5-ramp__cell" data-role="text-faint"></i>
+              <i class="hln-v5-ramp__cell" data-role="accent"></i>
+              <i class="hln-v5-ramp__cell" data-role="cool"></i>
+              <i class="hln-v5-ramp__cell" data-role="warm"></i>
+              <i class="hln-v5-ramp__cell" data-role="accent-fill"></i>
+              <i class="hln-v5-ramp__cell" data-role="cool-fill"></i>
+              <i class="hln-v5-ramp__cell" data-role="warm-fill"></i>
+              <i class="hln-v5-ramp__cell" data-role="success"></i>
+              <i class="hln-v5-ramp__cell" data-role="warning"></i>
+              <i class="hln-v5-ramp__cell" data-role="danger"></i>
+              <i class="hln-v5-ramp__cell" data-role="info"></i>
+            </div>
+          </div>
+
+          <div class="hln-v5-cols">
+            <section class="hln-v5-col">
+              <!-- 01 和弦色板求解器 -->
+              <article class="hln-v5-plane" id="v5-solver-stage" data-hln-motion="panel">
+                <header class="hln-v5-plane__head">
+                  <div class="hln-v5-plane__lead">
+                    <span class="hln-v5-plane__num">01</span>
+                    <h3 class="hln-v5-plane__title">和弦色板求解器 · Palette Solver</h3>
+                  </div>
+                  <span class="hln-v5-chip" data-tone="cool">OKLCH</span>
+                </header>
+                <div class="hln-v5-plane__body">
+                  <div class="hln-v5-inline" role="group" aria-label="和弦关系">
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-size="sm" data-v5-mode="triad" data-active="true">三和弦</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-size="sm" data-v5-mode="split" data-active="false">分裂互补</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-size="sm" data-v5-mode="analogous" data-active="false">邻近</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-size="sm" data-v5-mode="tetrad" data-active="false">四和弦</button>
+                  </div>
+                  <div class="hln-v5-inline" role="group" aria-label="明暗极性">
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-size="sm" data-variant="outline" data-v5-polarity="light" data-active="true">亮面</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-size="sm" data-variant="outline" data-v5-polarity="dark" data-active="false">暗面</button>
+                  </div>
+                  <div class="hln-v5-stack">
+                    <div class="hln-v5-row">
+                      <label class="hln-v5-row__label" for="v5-hue">基色相 BASE HUE</label>
+                      <span class="hln-v5-row__value" id="v5-hue-val">255°</span>
+                    </div>
+                    <div class="hln-v5-slider">
+                      <span class="hln-v5-slider__fill"></span>
+                      <input type="range" id="v5-hue" min="0" max="360" step="1" value="255" aria-label="基色相" />
+                    </div>
+                  </div>
+                  <div class="hln-v5-stack">
+                    <div class="hln-v5-row">
+                      <label class="hln-v5-row__label" for="v5-chroma">彩度 CHROMA</label>
+                      <span class="hln-v5-row__value" id="v5-chroma-val">0.15</span>
+                    </div>
+                    <div class="hln-v5-slider">
+                      <span class="hln-v5-slider__fill"></span>
+                      <input type="range" id="v5-chroma" min="0.04" max="0.26" step="0.01" value="0.15" aria-label="彩度" />
+                    </div>
+                  </div>
+                  <div class="hln-v5-solver-readout" id="v5-solver-readout" aria-live="polite"></div>
+                  <div class="hln-v5-inline">
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="solid" id="v5-apply-skin">应用为皮肤</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="outline" id="v5-clear-skin">撤销皮肤</button>
+                    <span class="hln-v5-chip" id="v5-skin-status">未挂载皮肤</span>
+                  </div>
+                </div>
+                <footer class="hln-v5-plane__foot">
+                  <span id="v5-solver-status">最低文本对比度 —</span>
+                  <span id="v5-solver-tokens">— TOKENS</span>
+                </footer>
+              </article>
+
+              <!-- 02 弦图构造 -->
+              <article class="hln-v5-plane" data-hln-motion="panel">
+                <header class="hln-v5-plane__head">
+                  <div class="hln-v5-plane__lead">
+                    <span class="hln-v5-plane__num">02</span>
+                    <h3 class="hln-v5-plane__title">弦图构造 · Vector Stage</h3>
+                  </div>
+                  <span class="hln-v5-chip" data-tone="accent">4 MOTIFS</span>
+                </header>
+                <div class="hln-v5-plane__body">
+                  <div class="hln-v5-inline" role="group" aria-label="向量纹样">
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-size="sm" data-v5-motif="rosette" data-active="true">弦环</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-size="sm" data-v5-motif="lattice" data-active="false">晶格</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-size="sm" data-v5-motif="contour" data-active="false">等高带</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-size="sm" data-v5-motif="polar" data-active="false">极坐标</button>
+                  </div>
+                  <div class="hln-v5-vec" id="v5-vector-stage" aria-label="参数化向量纹样"></div>
+                  <div class="hln-v5-grid-3">
+                    <div class="hln-v5-stat">
+                      <span class="hln-v5-stat__value" id="v5-kpi-paths">0</span>
+                      <span class="hln-v5-stat__label">PATHS</span>
+                    </div>
+                    <div class="hln-v5-stat">
+                      <span class="hln-v5-stat__value" id="v5-kpi-segments">0</span>
+                      <span class="hln-v5-stat__label">SEGMENTS</span>
+                    </div>
+                    <div class="hln-v5-stat">
+                      <span class="hln-v5-stat__value" id="v5-kpi-length">0</span>
+                      <span class="hln-v5-stat__label">LENGTH</span>
+                    </div>
+                  </div>
+                  <div class="hln-v5-grid-3">
+                    <div class="hln-v5-stack">
+                      <div class="hln-v5-row">
+                        <label class="hln-v5-row__label" for="v5-param-0" id="v5-param-label-0">节点 NODES</label>
+                        <span class="hln-v5-row__value" id="v5-param-val-0">12</span>
+                      </div>
+                      <div class="hln-v5-slider">
+                        <span class="hln-v5-slider__fill"></span>
+                        <input type="range" id="v5-param-0" min="3" max="36" step="1" value="12" aria-label="参数一" />
+                      </div>
+                    </div>
+                    <div class="hln-v5-stack">
+                      <div class="hln-v5-row">
+                        <label class="hln-v5-row__label" for="v5-param-1" id="v5-param-label-1">步长 STEP</label>
+                        <span class="hln-v5-row__value" id="v5-param-val-1">5</span>
+                      </div>
+                      <div class="hln-v5-slider">
+                        <span class="hln-v5-slider__fill"></span>
+                        <input type="range" id="v5-param-1" min="1" max="11" step="1" value="5" aria-label="参数二" />
+                      </div>
+                    </div>
+                    <div class="hln-v5-stack">
+                      <div class="hln-v5-row">
+                        <label class="hln-v5-row__label" for="v5-param-2" id="v5-param-label-2">环数 RINGS</label>
+                        <span class="hln-v5-row__value" id="v5-param-val-2">3</span>
+                      </div>
+                      <div class="hln-v5-slider">
+                        <span class="hln-v5-slider__fill"></span>
+                        <input type="range" id="v5-param-2" min="1" max="4" step="1" value="3" aria-label="参数三" />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="hln-v5-inline">
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="solid" id="v5-replay-draw">重播描绘</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="outline" id="v5-toggle-draw" data-active="true" aria-pressed="true">描绘：开</button>
+                  </div>
+                </div>
+                <footer class="hln-v5-plane__foot">
+                  <span>stroke-dashoffset 描绘 · 路径长度实测归一化</span>
+                  <span id="v5-vec-caption">rosette</span>
+                </footer>
+              </article>
+            </section>
+
+            <section class="hln-v5-col">
+              <!-- 03 平面组件 -->
+              <article class="hln-v5-plane" data-hln-motion="panel">
+                <header class="hln-v5-plane__head">
+                  <div class="hln-v5-plane__lead">
+                    <span class="hln-v5-plane__num">03</span>
+                    <h3 class="hln-v5-plane__title">平面组件 · Flat Kit</h3>
+                  </div>
+                  <span class="hln-v5-chip">ZERO SHADOW</span>
+                </header>
+                <div class="hln-v5-plane__body">
+                  <div class="hln-v5-inline" role="group" aria-label="按钮变体">
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="solid">实心 Solid</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="cool">冷 Cool</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="warm">暖 Warm</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="outline">描边 Outline</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="tint">晕染 Tint</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="quiet">静默 Quiet</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="danger">危险 Danger</button>
+                  </div>
+                  <div class="hln-v5-inline">
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="outline" data-size="sm">小 Small</button>
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="outline" data-size="lg">大 Large</button>
+                    <span class="hln-v5-chip">NEUTRAL</span>
+                    <span class="hln-v5-chip" data-tone="accent">ACCENT</span>
+                    <span class="hln-v5-chip" data-tone="cool">COOL</span>
+                    <span class="hln-v5-chip" data-tone="warm">WARM</span>
+                    <span class="hln-v5-chip" data-tone="success">SUCCESS</span>
+                    <span class="hln-v5-chip" data-tone="warning">WARNING</span>
+                    <span class="hln-v5-chip" data-tone="danger">DANGER</span>
+                    <span class="hln-v5-chip" data-shape="pill" data-tone="accent">PILL</span>
+                    <span class="hln-v5-badge">7</span>
+                  </div>
+                  <div class="hln-v5-grid-2">
+                    <label class="hln-v5-stack">
+                      <span class="hln-v5-row__label">文本域 FIELD</span>
+                      <input type="text" data-hln-ui-field value="Chord" aria-label="文本域示例" />
+                    </label>
+                    <label class="hln-v5-stack">
+                      <span class="hln-v5-row__label">下拉 SELECT</span>
+                      <select data-hln-ui-field aria-label="下拉示例">
+                        <option>三和弦 Triad</option>
+                        <option>分裂互补 Split</option>
+                        <option>邻近和弦 Analogous</option>
+                        <option>四和弦 Tetrad</option>
+                      </select>
+                    </label>
+                  </div>
+                  <div class="hln-v5-row">
+                    <span class="hln-v5-row__label">开关 SWITCH · 弹簧位移</span>
+                    <button type="button" class="hln-v5-switch" role="switch" aria-checked="true" data-active="true" data-hln-ui-control aria-label="弹簧开关示例">
+                      <span class="hln-v5-switch__thumb"></span>
+                    </button>
+                  </div>
+                  <div class="hln-v5-stack">
+                    <div class="hln-v5-row">
+                      <label class="hln-v5-row__label" for="v5-progress-range">分段进度 PROGRESS</label>
+                      <span class="hln-v5-row__value" id="v5-progress-val">14 / 20</span>
+                    </div>
+                    <div class="hln-v5-progress" id="v5-progress"></div>
+                    <div class="hln-v5-slider">
+                      <span class="hln-v5-slider__fill"></span>
+                      <input type="range" id="v5-progress-range" min="0" max="20" step="1" value="14" aria-label="进度值" />
+                    </div>
+                  </div>
+                  <div class="hln-v5-tabs" role="tablist" aria-label="标签页示例">
+                    <button type="button" class="hln-v5-tabs__tab" role="tab" data-active="true" aria-selected="true">概览</button>
+                    <button type="button" class="hln-v5-tabs__tab" role="tab" data-active="false" aria-selected="false">向量</button>
+                    <button type="button" class="hln-v5-tabs__tab" role="tab" data-active="false" aria-selected="false">配色</button>
+                    <button type="button" class="hln-v5-tabs__tab" role="tab" data-active="false" aria-selected="false">动效</button>
+                  </div>
+                  <div class="hln-v5-scroll-x">
+                    <table class="hln-v5-table">
+                      <thead>
+                        <tr><th>令牌</th><th>角色</th><th data-num>最低对比度</th></tr>
+                      </thead>
+                      <tbody id="v5-contrast-table"></tbody>
+                    </table>
+                  </div>
+                  <div class="hln-v5-toast" data-tone="success">
+                    <span class="hln-v5-chip" data-tone="success">OK</span>
+                    <span>平面提示条：左边框 3px 表达语义，不使用阴影。</span>
+                  </div>
+                </div>
+                <footer class="hln-v5-plane__foot">
+                  <span>悬停时底边「弦」用弹簧拉满</span>
+                  <span>全直角 · 零阴影 · 零渐变</span>
+                </footer>
+              </article>
+
+              <!-- 04 动效实验台 -->
+              <article class="hln-v5-plane" data-hln-motion="panel">
+                <header class="hln-v5-plane__head">
+                  <div class="hln-v5-plane__lead">
+                    <span class="hln-v5-plane__num">04</span>
+                    <h3 class="hln-v5-plane__title">动效实验台 · Motion Lab</h3>
+                  </div>
+                  <span class="hln-v5-chip" data-tone="warm">linear()</span>
+                </header>
+                <div class="hln-v5-plane__body">
+                  <div class="hln-v5-grid-4" id="v5-spring-grid"></div>
+                  <div class="hln-v5-inline">
+                    <button type="button" class="hln-v5-btn" data-hln-ui-control data-variant="solid" id="v5-motion-replay">重播入场 + 描绘</button>
+                    <span class="hln-v5-chip" id="v5-motion-status">REDUCED-MOTION: OFF</span>
+                  </div>
+                </div>
+                <footer class="hln-v5-plane__foot">
+                  <span>四条曲线均为阻尼弹簧解析解采样</span>
+                  <span>循环动效仅限环境纹样层</span>
+                </footer>
+              </article>
+
+              <!-- 05 插件架 -->
+              <article class="hln-v5-plane" data-hln-motion="panel">
+                <header class="hln-v5-plane__head">
+                  <div class="hln-v5-plane__lead">
+                    <span class="hln-v5-plane__num">05</span>
+                    <h3 class="hln-v5-plane__title">插件契约仓 · kalcirite.workbench/1</h3>
+                  </div>
+                  <span class="hln-v5-chip" data-tone="success">zod@4.4.3 mini</span>
+                </header>
+                <div class="hln-v5-plane__body">
+                  <div class="hln-v5-stack" id="v5-plugin-rack"></div>
+                </div>
+                <footer class="hln-v5-plane__foot">
+                  <span id="v5-guard-status">— / — MANIFESTS VERIFIED</span>
+                  <span>NO LOCAL NODE_MODULES</span>
+                </footer>
+              </article>
+            </section>
+          </div>
+        </div>
+
+        <!-- ==================================================================
              v4 FOLIO — Calm Minimal Multi-Pigment Reading Desk
              ================================================================== -->
         <div class="hln-v4-desk" id="demo-layout-v4" data-showcase-view="v4">
@@ -1989,6 +2515,388 @@
           </div>
         </div>
 
+        <!-- ==================================================================
+             v4.2 ATELIER — Tactile Architectural Atelier Studio Desk
+             ================================================================== -->
+        <div class="hln-v42-desk" id="demo-layout-v42" data-showcase-view="v42" data-density="standard" data-hln-ui-scroll>
+          <header class="hln-v42-masthead" data-hln-ui-bar>
+            <span class="hln-v42-masthead__mark" aria-hidden="true">A·4.2</span>
+            <div class="hln-v42-masthead__identity">
+              <span class="hln-v42-masthead__runhead">Atelier · Edition 4.2</span>
+              <h2 class="hln-v42-masthead__title">设计工坊与交互台</h2>
+            </div>
+            <div class="hln-v42-masthead__right">
+              <div class="hln-v42-masthead__swatches" aria-label="当前主题双颜料预览">
+                <span class="hln-v42-swatch-dot hln-v42-swatch-dot--primary" title="主颜料 Primary"></span>
+                <span class="hln-v42-swatch-dot hln-v42-swatch-dot--cool" title="副颜料 Cool"></span>
+                <span class="hln-v42-readout" id="v42-masthead-pair">#214e78 × #924227</span>
+              </div>
+              <span class="hln-v42-masthead__meta">v4.2.0 · 8 MINERAL PAIRS · WASH 2.0</span>
+            </div>
+          </header>
+
+          <div class="hln-v42-cols">
+            <!-- ============ Column 1 · Editorial Dialogue & Live Composer ============ -->
+            <section class="hln-v42-col">
+              <article class="hln-v42-panel" data-hln-ui-surface="panel" data-hln-motion="panel">
+                <header class="hln-v42-panel__head">
+                  <div class="hln-v42-panel__head-lead">
+                    <span class="hln-v42-index">01</span>
+                    <span class="hln-v42-runhead">Dialogue</span>
+                    <h3 class="hln-v42-panel__title">会话与批注</h3>
+                  </div>
+                  <span class="hln-v42-chip" data-tone="cool">双颜料语义</span>
+                </header>
+                <div class="hln-v42-panel__body">
+                  <div class="hln-v42-thread" id="v42-thread" data-hln-ui-scroll>
+                    <div class="hln-v42-msg hln-v42-msg--user" data-hln-motion="item">
+                      <div class="hln-v42-msg__meta">
+                        <span>设计师 · 09:40</span>
+                        <span class="hln-v42-msg__tag">THE WASH 2.0</span>
+                      </div>
+                      <p class="hln-v42-msg__body">v4.2 需要比 v4.0 更立体的纸张层次，保留柔和 4/6/8px 圆角，同时让按钮、滑块与验收清单真正可交互。</p>
+                    </div>
+                    <div class="hln-v42-msg" data-hln-motion="item">
+                      <div class="hln-v42-msg__meta">
+                        <span>系统构型 · 09:40</span>
+                        <span>LIMESTONE</span>
+                      </div>
+                      <p class="hln-v42-msg__body">已启用「石灰岩 Limestone」默认画布：主颜料普鲁士蓝负责选中态与主操作，副颜料陶赭用于对照数据与结构批注。</p>
+                      <div class="hln-v42-callout">
+                        令牌约束：正文 14.5px / 行距 1.65 / tabular-nums · 全量文本层级通过 WCAG AA (≥ 4.5:1) 对比度校验。
+                      </div>
+                    </div>
+                    <div class="hln-v42-msg hln-v42-msg--user" data-hln-motion="item">
+                      <div class="hln-v42-msg__meta">
+                        <span>设计师 · 09:42</span>
+                        <span class="hln-v42-msg__tag">DARK STUDIO</span>
+                      </div>
+                      <p class="hln-v42-msg__body">深色模式想看一种暖黄铜配矿石炭灰的调性，不要纯黑死板底。</p>
+                    </div>
+                    <div class="hln-v42-msg" data-hln-motion="item">
+                      <div class="hln-v42-msg__meta">
+                        <span>系统构型 · 09:42</span>
+                        <span>OBSIDIAN</span>
+                      </div>
+                      <p class="hln-v42-msg__body">左侧主题栏提供「曜石 Obsidian」与另外三套深色书斋主题，全部采用抬升矿物灰底与 1px 顶部高光棱线。</p>
+                    </div>
+                  </div>
+                </div>
+                <footer class="hln-v42-panel__foot">
+                  <span id="v42-thread-count">4 条记录</span>
+                  <span class="hln-v42-readout">STATIC SURFACE · 0 LOOP</span>
+                </footer>
+              </article>
+
+              <div class="hln-v42-composer" data-hln-motion="panel">
+                <textarea class="hln-v42-composer__field" id="v42-composer-input" rows="3" placeholder="输入批注或指令，按发送即可追加到上方会话流…"></textarea>
+                <div class="hln-v42-composer__row">
+                  <div class="hln-v42-composer__tools">
+                    <button type="button" class="hln-v42-btn" data-hln-ui-control data-variant="quiet" data-v42-snippet="摘要：请保持主次双颜料对比与 8px 圆角上限。">
+                      <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h10M4 18h14"/></svg>
+                      摘要
+                    </button>
+                    <button type="button" class="hln-v42-btn" data-hln-ui-control data-variant="quiet" data-v42-snippet="规范：检查 320px 零横向溢出与焦点环可见性。">
+                      <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>
+                      规范
+                    </button>
+                    <button type="button" class="hln-v42-btn" data-hln-ui-control data-variant="quiet" data-v42-snippet="「设计不仅在于外观，更在于它如何被从容地使用。」">
+                      <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17h4l2-12H7zM14 17h4l2-12h-6"/></svg>
+                      引用
+                    </button>
+                  </div>
+                  <div class="hln-v42-composer__send-wrap">
+                    <span class="hln-v42-charcount" id="v42-char-count">0 字</span>
+                    <button type="button" class="hln-v42-btn" id="v42-send-btn" data-hln-ui-control data-variant="accent">发送</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- ============ Column 2 · Precision Control Bench ============ -->
+            <section class="hln-v42-col">
+              <article class="hln-v42-panel" data-hln-ui-surface="panel" data-hln-motion="panel">
+                <header class="hln-v42-panel__head">
+                  <div class="hln-v42-panel__head-lead">
+                    <span class="hln-v42-index">02</span>
+                    <span class="hln-v42-runhead">Workbench</span>
+                    <h3 class="hln-v42-panel__title">控制工坊</h3>
+                  </div>
+                  <span class="hln-v42-chip" data-tone="success">WCAG AA</span>
+                </header>
+                <div class="hln-v42-panel__body">
+                  <div class="hln-v42-fieldset">
+                    <div class="hln-v42-fieldset__row">
+                      <span class="hln-v42-fieldset__label" id="v42-density-label">版面密度 · Density</span>
+                      <span class="hln-v42-readout" id="v42-density-readout">STANDARD · 16px</span>
+                    </div>
+                    <div class="hln-v42-seg" role="radiogroup" aria-labelledby="v42-density-label" data-v42-seg="density">
+                      <button type="button" class="hln-v42-seg__opt" data-hln-ui-control data-v42-density="compact" role="radio" aria-checked="false">紧凑</button>
+                      <button type="button" class="hln-v42-seg__opt" data-hln-ui-control data-v42-density="standard" data-active="true" role="radio" aria-checked="true">标准</button>
+                      <button type="button" class="hln-v42-seg__opt" data-hln-ui-control data-v42-density="relaxed" role="radio" aria-checked="false">宽松</button>
+                    </div>
+                  </div>
+
+                  <hr class="hln-v42-rule" />
+
+                  <div class="hln-v42-fieldset">
+                    <div class="hln-v42-fieldset__row">
+                      <span class="hln-v42-fieldset__label" id="v42-material-label">纸面材质 · Surface Token</span>
+                      <span class="hln-v42-readout" id="v42-material-readout">PANEL</span>
+                    </div>
+                    <div class="hln-v42-seg" role="radiogroup" aria-labelledby="v42-material-label" data-v42-seg="material">
+                      <button type="button" class="hln-v42-seg__opt" data-hln-ui-control data-v42-material="panel" data-active="true" role="radio" aria-checked="true">纸面 Panel</button>
+                      <button type="button" class="hln-v42-seg__opt" data-hln-ui-control data-v42-material="glass" role="radio" aria-checked="false">微透 Glass</button>
+                      <button type="button" class="hln-v42-seg__opt" data-hln-ui-control data-v42-material="inset" role="radio" aria-checked="false">凹槽 Inset</button>
+                    </div>
+                    <div class="hln-v42-specimen" id="v42-material-specimen" data-material="panel">
+                      <div class="hln-v42-specimen__head">
+                        <span>LIVE SPECIMEN</span>
+                        <span id="v42-specimen-metrics">1.65 LEADING · 10% WASH</span>
+                      </div>
+                      <p class="hln-v42-specimen__copy">纸张微光泽与发丝边线协同构筑景深，调节下方滑块可实时观察正文行距与洗色浓度变化。</p>
+                    </div>
+                  </div>
+
+                  <hr class="hln-v42-rule" />
+
+                  <div class="hln-v42-slider-pair">
+                    <div class="hln-v42-fieldset">
+                      <div class="hln-v42-fieldset__row">
+                        <label class="hln-v42-fieldset__label" for="v42-slider-wash">洗色浓度</label>
+                        <span class="hln-v42-readout" id="v42-wash-readout">10%</span>
+                      </div>
+                      <input class="hln-v42-slider" id="v42-slider-wash" type="range" min="6" max="18" value="10" style="--fill: 33%" />
+                    </div>
+                    <div class="hln-v42-fieldset">
+                      <div class="hln-v42-fieldset__row">
+                        <label class="hln-v42-fieldset__label" for="v42-slider-leading">正文行距</label>
+                        <span class="hln-v42-readout" id="v42-leading-readout">1.65</span>
+                      </div>
+                      <input class="hln-v42-slider" id="v42-slider-leading" type="range" min="145" max="185" value="165" style="--fill: 50%" />
+                    </div>
+                  </div>
+
+                  <hr class="hln-v42-rule" />
+
+                  <div class="hln-v42-fieldset">
+                    <span class="hln-v42-fieldset__label">排版与对齐开关 · Switches</span>
+                    <div class="hln-v42-switches">
+                      <button type="button" class="hln-v42-switch" data-hln-ui-control data-active="true" aria-checked="true">
+                        <span class="hln-v42-switch__track" aria-hidden="true"><span class="hln-v42-switch__dot"></span></span>
+                        <span>等宽数字对齐</span>
+                      </button>
+                      <button type="button" class="hln-v42-switch" data-hln-ui-control aria-checked="false">
+                        <span class="hln-v42-switch__track" aria-hidden="true"><span class="hln-v42-switch__dot"></span></span>
+                        <span>高对比边线</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <hr class="hln-v42-rule" />
+
+                  <div class="hln-v42-fieldset">
+                    <span class="hln-v42-fieldset__label">状态标签 · Status Chips (仅芯片可用 Pill 圆角)</span>
+                    <div class="hln-v42-chips">
+                      <span class="hln-v42-chip" data-tone="success">已校验</span>
+                      <span class="hln-v42-chip" data-tone="accent">主颜料</span>
+                      <span class="hln-v42-chip" data-tone="cool">次颜料</span>
+                      <span class="hln-v42-chip" data-tone="warning">待复核</span>
+                      <span class="hln-v42-chip" data-tone="danger">阻断</span>
+                    </div>
+                  </div>
+
+                  <hr class="hln-v42-rule" />
+
+                  <div class="hln-v42-form-pair">
+                    <div class="hln-v42-fieldset">
+                      <label class="hln-v42-fieldset__label" for="v42-doc-title">手稿编号</label>
+                      <input class="hln-v42-field" id="v42-doc-title" type="text" value="ATELIER-042" data-hln-ui-field />
+                    </div>
+                    <div class="hln-v42-fieldset">
+                      <label class="hln-v42-fieldset__label" for="v42-grid-mode">栅格模式</label>
+                      <select id="v42-grid-mode" data-hln-ui-field>
+                        <option value="asymmetric" selected>三栏非对称工坊</option>
+                        <option value="editorial">双栏精读版式</option>
+                        <option value="compact">单栏焦点阅读</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <hr class="hln-v42-rule" />
+
+                  <div class="hln-v42-fieldset">
+                    <div class="hln-v42-fieldset__row">
+                      <span class="hln-v42-fieldset__label">可拖拽分栏线 · 14px Split Handle</span>
+                      <span class="hln-v42-readout" id="v42-split-readout">62% / 38%</span>
+                    </div>
+                    <div class="hln-v42-split" id="v42-split-box">
+                      <span class="hln-v42-split__pane" id="v42-split-left">主画布 62%</span>
+                      <div data-hln-ui-resize-handle="vertical" id="v42-split-handle" role="separator" tabindex="0" aria-label="拖拽调整分栏比例"></div>
+                      <span class="hln-v42-split__pane hln-v42-split__pane--right" id="v42-split-right">边注 38%</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="hln-v42-panel" data-hln-ui-surface="panel" data-hln-motion="panel">
+                <header class="hln-v42-panel__head">
+                  <div class="hln-v42-panel__head-lead">
+                    <span class="hln-v42-index">2B</span>
+                    <span class="hln-v42-runhead">Actions</span>
+                    <h3 class="hln-v42-panel__title">操作栏</h3>
+                  </div>
+                  <span class="hln-v42-readout" id="v42-action-status">就绪</span>
+                </header>
+                <div class="hln-v42-panel__body">
+                  <div class="hln-v42-actions">
+                    <button type="button" class="hln-v42-btn" id="v42-btn-publish" data-hln-ui-control data-variant="accent">发布定稿</button>
+                    <button type="button" class="hln-v42-btn" id="v42-btn-export" data-hln-ui-control data-variant="cool">导出令牌</button>
+                    <button type="button" class="hln-v42-btn" id="v42-btn-replay" data-hln-ui-control data-variant="ghost">重播入场</button>
+                    <button type="button" class="hln-v42-btn" id="v42-btn-reset" data-hln-ui-control data-variant="danger">重置参数</button>
+                  </div>
+                </div>
+              </article>
+            </section>
+
+            <!-- ============ Column 3 · Colophon, Dual Pigments & Checklist ============ -->
+            <section class="hln-v42-col">
+              <article class="hln-v42-card" data-hln-motion="panel">
+                <span class="hln-v42-card__folio">ED—4.2</span>
+                <h3 class="hln-v42-card__title">第四代之二 · 工坊规范</h3>
+                <p class="hln-v42-card__lede">在纸墨极简基础上叠加触感纸层、主次双颜料叙事与实用微交互组件，兼顾阅读松弛感与生产级精确度。</p>
+
+                <dl class="hln-v42-spec">
+                  <div class="hln-v42-spec__row">
+                    <dt class="hln-v42-spec__k">引擎版本</dt>
+                    <dd class="hln-v42-spec__v">4.2.0 Atelier</dd>
+                  </div>
+                  <div class="hln-v42-spec__row">
+                    <dt class="hln-v42-spec__k">主题目录</dt>
+                    <dd class="hln-v42-spec__v">8 套 · 4 浅矿纸 / 4 深书斋</dd>
+                  </div>
+                  <div class="hln-v42-spec__row">
+                    <dt class="hln-v42-spec__k">对比度合约</dt>
+                    <dd class="hln-v42-spec__v">WCAG AA ≥ 4.5:1 (全层级)</dd>
+                  </div>
+                  <div class="hln-v42-spec__row">
+                    <dt class="hln-v42-spec__k">圆角 / 动效</dt>
+                    <dd class="hln-v42-spec__v">≤ 8px 柔角 · 8 种单次入场</dd>
+                  </div>
+                  <div class="hln-v42-spec__row">
+                    <dt class="hln-v42-spec__k">背景纹理</dt>
+                    <dd class="hln-v42-spec__v">7 款静态肌理 · 零循环动画</dd>
+                  </div>
+                </dl>
+
+                <div class="hln-v42-pigments">
+                  <div class="hln-v42-pigment">
+                    <span class="hln-v42-pigment__chip" style="--pigment: var(--hln-ui-accent)" aria-hidden="true"></span>
+                    <span class="hln-v42-pigment__name" id="v42-hex-accent">主颜料</span>
+                  </div>
+                  <div class="hln-v42-pigment">
+                    <span class="hln-v42-pigment__chip" style="--pigment: var(--hln-ui-accent-cool)" aria-hidden="true"></span>
+                    <span class="hln-v42-pigment__name" id="v42-hex-cool">副颜料</span>
+                  </div>
+                  <div class="hln-v42-pigment">
+                    <span class="hln-v42-pigment__chip" style="--pigment: var(--hln-ui-bg-1)" aria-hidden="true"></span>
+                    <span class="hln-v42-pigment__name" id="v42-hex-surface">纸面</span>
+                  </div>
+                  <div class="hln-v42-pigment">
+                    <span class="hln-v42-pigment__chip" style="--pigment: var(--hln-ui-text)" aria-hidden="true"></span>
+                    <span class="hln-v42-pigment__name" id="v42-hex-ink">墨色</span>
+                  </div>
+                </div>
+
+                <div class="hln-v42-bars">
+                  <div class="hln-v42-bar">
+                    <span class="hln-v42-bar__label">呼吸留白</span>
+                    <span class="hln-v42-bar__track"><span class="hln-v42-bar__fill" style="--fill: 88%" data-tone="neutral"></span></span>
+                    <span class="hln-v42-bar__pct">88%</span>
+                  </div>
+                  <div class="hln-v42-bar">
+                    <span class="hln-v42-bar__label">主色交互</span>
+                    <span class="hln-v42-bar__track"><span class="hln-v42-bar__fill" style="--fill: 74%"></span></span>
+                    <span class="hln-v42-bar__pct">74%</span>
+                  </div>
+                  <div class="hln-v42-bar">
+                    <span class="hln-v42-bar__label">副色对照</span>
+                    <span class="hln-v42-bar__track"><span class="hln-v42-bar__fill" style="--fill: 46%" data-tone="cool"></span></span>
+                    <span class="hln-v42-bar__pct">46%</span>
+                  </div>
+                  <div class="hln-v42-bar">
+                    <span class="hln-v42-bar__label">文字墨度</span>
+                    <span class="hln-v42-bar__track"><span class="hln-v42-bar__fill" style="--fill: 96%" data-tone="ink"></span></span>
+                    <span class="hln-v42-bar__pct">96%</span>
+                  </div>
+                </div>
+
+                <div class="hln-v42-steps" id="v42-stepper" role="group" aria-label="阶段进度">
+                  <button type="button" class="hln-v42-step" data-state="done" data-v42-step="0">
+                    <span class="hln-v42-step__dot" aria-hidden="true"></span>
+                    <span class="hln-v42-step__label">01 构思</span>
+                  </button>
+                  <button type="button" class="hln-v42-step" data-state="done" data-v42-step="1">
+                    <span class="hln-v42-step__dot" aria-hidden="true"></span>
+                    <span class="hln-v42-step__label">02 排版</span>
+                  </button>
+                  <button type="button" class="hln-v42-step" data-state="current" data-v42-step="2" aria-current="step">
+                    <span class="hln-v42-step__dot" aria-hidden="true"></span>
+                    <span class="hln-v42-step__label">03 校色</span>
+                  </button>
+                  <button type="button" class="hln-v42-step" data-state="pending" data-v42-step="3">
+                    <span class="hln-v42-step__dot" aria-hidden="true"></span>
+                    <span class="hln-v42-step__label">04 交付</span>
+                  </button>
+                </div>
+              </article>
+
+              <article class="hln-v42-panel" data-hln-ui-surface="panel" data-hln-motion="panel">
+                <header class="hln-v42-panel__head">
+                  <div class="hln-v42-panel__head-lead">
+                    <span class="hln-v42-index">03</span>
+                    <span class="hln-v42-runhead">Acceptance</span>
+                    <h3 class="hln-v42-panel__title">交互验收清单</h3>
+                  </div>
+                  <span class="hln-v42-readout" id="v42-check-summary">3 / 4 已通过</span>
+                </header>
+                <div class="hln-v42-panel__body">
+                  <div class="hln-v42-checklist" id="v42-checklist">
+                    <button type="button" class="hln-v42-check-item" data-hln-ui-control data-active="true" aria-pressed="true">
+                      <span class="hln-v42-check-item__lead">
+                        <span class="hln-v42-check-box" aria-hidden="true">✓</span>
+                        <span>8 套主题全层级 WCAG AA 对比度达标</span>
+                      </span>
+                      <span class="hln-v42-check-tag">CONTRAST</span>
+                    </button>
+                    <button type="button" class="hln-v42-check-item" data-hln-ui-control data-active="true" aria-pressed="true">
+                      <span class="hln-v42-check-item__lead">
+                        <span class="hln-v42-check-box" aria-hidden="true">✓</span>
+                        <span>320px 视口无横向溢出且触控区充足</span>
+                      </span>
+                      <span class="hln-v42-check-tag">LAYOUT</span>
+                    </button>
+                    <button type="button" class="hln-v42-check-item" data-hln-ui-control data-active="true" aria-pressed="true">
+                      <span class="hln-v42-check-item__lead">
+                        <span class="hln-v42-check-box" aria-hidden="true">✓</span>
+                        <span>静态环境底纹与单次入场动效（零循环）</span>
+                      </span>
+                      <span class="hln-v42-check-tag">MOTION</span>
+                    </button>
+                    <button type="button" class="hln-v42-check-item" data-hln-ui-control data-active="false" aria-pressed="false">
+                      <span class="hln-v42-check-item__lead">
+                        <span class="hln-v42-check-box" aria-hidden="true"></span>
+                        <span>浏览器多主题截图目视复核完成</span>
+                      </span>
+                      <span class="hln-v42-check-tag">VISUAL QA</span>
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </section>
+          </div>
+        </div>
+
         <!-- Status Bar -->
         <footer class="paralos-statusbar">
           <button class="status-user" data-hln-ui-control data-hln-motion="control" type="button" id="btn-status-user" aria-haspopup="dialog" aria-controls="settings-popover" aria-expanded="false">
@@ -2018,6 +2926,9 @@
       <label>
         <span>Active UI Engine</span>
         <select data-hln-ui-field id="select-ui-version">
+          <option value="v5">v5 Chord (向量 · 平面 · 和弦)</option>
+          <option value="v4.3">v4.3 Vector Construct (Endfield × Swiss Graphic)</option>
+          <option value="v4.2">v4.2 Atelier (Tactile Architectural Edition)</option>
           <option value="v4">v4.0 Folio (Calm Minimal Multi-Pigment)</option>
           <option value="v3.8">v3.8 Cosmic Viewport Lens (Astrophysics Observatory)</option>
           <option value="v3.5">v3.5 Algorithmic Vector &amp; Data-Stream (AI Studio)</option>
@@ -2051,6 +2962,8 @@
       </label>
     </div>
 
-    <script src="app.js?v=hci-20261023-v4"></script>
+    <script src="styles/v43-plugins.bundle.js" defer></script>
+    <script src="styles/v5-plugins.bundle.js" defer></script>
+    <script src="app.js?v=hci-20261202-v43"></script>
   </body>
 </html>

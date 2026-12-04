@@ -2416,7 +2416,19 @@ body:not([data-hln-ui-version="v4"]) [data-showcase-view="v4"] {
   display: none !important;
 }
 
-body:is([data-hln-ui-version="v3"], [data-hln-ui-version="v3.2"], [data-hln-ui-version="v3.5"], [data-hln-ui-version="v3.8"], [data-hln-ui-version="v4"]) [data-showcase-view="legacy"] {
+body:not([data-hln-ui-version="v4.2"]) [data-showcase-view="v42"] {
+  display: none !important;
+}
+
+body:not([data-hln-ui-version="v4.3"]) [data-showcase-view="v43"] {
+  display: none !important;
+}
+
+body:not([data-hln-ui-version="v5"]) [data-showcase-view="v5"] {
+  display: none !important;
+}
+
+body:is([data-hln-ui-version="v3"], [data-hln-ui-version="v3.2"], [data-hln-ui-version="v3.5"], [data-hln-ui-version="v3.8"], [data-hln-ui-version="v4"], [data-hln-ui-version="v4.2"], [data-hln-ui-version="v4.3"], [data-hln-ui-version="v5"]) [data-showcase-view="legacy"] {
   display: none !important;
 }
 
@@ -2513,6 +2525,93 @@ body.sidebar-collapsed .paralos-sidebar {
   border-radius: 0;
   background:
     radial-gradient(circle at 3px 3px, var(--hln-ui-accent) 1px, transparent 1.5px) 0 0 / 6px 6px,
+    var(--hln-ui-bg-0);
+}
+
+/* v4.2 Atelier Static Background Preset Swatches */
+.background-preset[data-bg-motion="limestone-grain"] .background-preset-swatch {
+  border-radius: 4px;
+  background:
+    radial-gradient(circle at 2px 2px, color-mix(in srgb, var(--hln-ui-text) 24%, transparent) 1px, transparent 1.5px) 0 0 / 5px 5px,
+    var(--hln-ui-bg-0);
+}
+
+.background-preset[data-bg-motion="atelier-margin"] .background-preset-swatch {
+  border-radius: 4px;
+  background:
+    linear-gradient(90deg, transparent 22%, var(--hln-ui-accent) 24%, transparent 26%, transparent 32%, var(--hln-ui-line-strong) 34%, transparent 36%),
+    linear-gradient(180deg, transparent 74%, var(--hln-ui-line-strong) 76%, transparent 78%),
+    var(--hln-ui-bg-0);
+}
+
+.background-preset[data-bg-motion="pigment-wash"] .background-preset-swatch {
+  border-radius: 4px;
+  background:
+    radial-gradient(circle at 25% 25%, color-mix(in srgb, var(--hln-ui-accent) 45%, transparent), transparent 65%),
+    radial-gradient(circle at 80% 80%, color-mix(in srgb, var(--hln-ui-accent-cool) 45%, transparent), transparent 65%),
+    var(--hln-ui-bg-0);
+}
+
+.background-preset[data-bg-motion="draft-rules"] .background-preset-swatch {
+  border-radius: 4px;
+  background:
+    repeating-linear-gradient(180deg, color-mix(in srgb, var(--hln-ui-line-strong) 70%, transparent) 0 1px, transparent 1px 6px),
+    var(--hln-ui-bg-0);
+}
+
+.background-preset[data-bg-motion="swiss-grid"] .background-preset-swatch {
+  border-radius: 4px;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--hln-ui-line-strong) 70%, transparent) 1px, transparent 1px) 0 0 / 8px 8px,
+    linear-gradient(180deg, color-mix(in srgb, var(--hln-ui-line-strong) 70%, transparent) 1px, transparent 1px) 0 0 / 8px 8px,
+    var(--hln-ui-bg-0);
+}
+
+.background-preset[data-bg-motion="linen-weave"] .background-preset-swatch {
+  border-radius: 4px;
+  background:
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--hln-ui-text) 14%, transparent) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(0deg, color-mix(in srgb, var(--hln-ui-text) 14%, transparent) 0 1px, transparent 1px 4px),
+    var(--hln-ui-bg-0);
+}
+
+/* v4.3 Vector Construct Background Preset Swatches */
+.background-preset[data-bg-motion="endfield-grid"] .background-preset-swatch {
+  border-radius: 0;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--hln-ui-accent) 42%, transparent) 1px, transparent 1px) 0 0 / 7px 7px,
+    linear-gradient(180deg, color-mix(in srgb, var(--hln-ui-accent) 42%, transparent) 1px, transparent 1px) 0 0 / 7px 7px,
+    var(--hln-ui-bg-0);
+}
+
+.background-preset[data-bg-motion="rhodes-contour"] .background-preset-swatch,
+.background-preset[data-bg-motion="polar-cross"] .background-preset-swatch {
+  border-radius: 0;
+  background:
+    repeating-radial-gradient(circle at 60% 60%, transparent 0 3px, color-mix(in srgb, var(--hln-ui-accent) 45%, transparent) 3px 4px),
+    var(--hln-ui-bg-0);
+}
+
+.background-preset[data-bg-motion="swiss-poster-rule"] .background-preset-swatch {
+  border-radius: 0;
+  background:
+    linear-gradient(90deg, transparent 22%, var(--hln-ui-accent) 24%, transparent 28%),
+    linear-gradient(180deg, transparent 34%, var(--hln-ui-line-strong) 36%, transparent 38%),
+    var(--hln-ui-bg-0);
+}
+
+.background-preset[data-bg-motion="isometric-prism"] .background-preset-swatch {
+  border-radius: 0;
+  background:
+    linear-gradient(30deg, color-mix(in srgb, var(--hln-ui-accent-cool) 45%, transparent) 1px, transparent 1px) 0 0 / 8px 8px,
+    linear-gradient(150deg, color-mix(in srgb, var(--hln-ui-accent-cool) 45%, transparent) 1px, transparent 1px) 0 0 / 8px 8px,
+    var(--hln-ui-bg-0);
+}
+
+.background-preset[data-bg-motion="hazard-datum"] .background-preset-swatch {
+  border-radius: 0;
+  background:
+    repeating-linear-gradient(-45deg, color-mix(in srgb, var(--hln-ui-accent) 45%, transparent) 0 2px, transparent 2px 6px),
     var(--hln-ui-bg-0);
 }
 

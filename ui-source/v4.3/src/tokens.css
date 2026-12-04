@@ -1,0 +1,108 @@
+/* ProjectHLN UI System v4.3 - Vector Construct Tokens (tokens.css)
+   Endfield Tactical Industrial × Swiss Graphic Design × Parametric Vector.
+   Default theme: construct-endfield (终末地工业). */
+
+:root,
+[data-hln-ui-root] {
+  --hln-ui-space-1: 4px;
+  --hln-ui-space-2: 8px;
+  --hln-ui-space-3: 12px;
+  --hln-ui-space-4: 16px;
+  --hln-ui-space-5: 24px;
+  --hln-ui-space-6: 32px;
+
+  --hln-ui-radius-xs: 2px;
+  --hln-ui-radius-sm: 3px;
+  --hln-ui-radius-md: 4px;
+  --hln-ui-radius-lg: 6px;
+  --hln-ui-radius-pill: 999px;
+
+  --hln-v43-chamfer: 9px;
+  --hln-v43-chamfer-sm: 6px;
+
+  --hln-ui-hairline: 1px;
+  --hln-ui-blur: 0px;
+  --hln-ui-topbar-height: 56px;
+  --hln-ui-control-height: 34px;
+  --hln-ui-field-height: 34px;
+  --hln-ui-bg-image: none;
+
+  --hln-ui-duration-fast: 130ms;
+  --hln-ui-duration-standard: 200ms;
+  --hln-ui-duration-slow: 280ms;
+  --hln-ui-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --hln-ui-ease-spring: cubic-bezier(0.34, 1.46, 0.64, 1);
+  --hln-ui-motion-stagger: 36ms;
+
+  --hln-ui-shadow-sm: 2px 2px 0 rgba(0, 0, 0, 0.24);
+  --hln-ui-shadow-md: 4px 4px 0 rgba(0, 0, 0, 0.32);
+  --hln-ui-shadow-lg: 6px 6px 0 rgba(0, 0, 0, 0.38);
+
+  /* Paired Latin x CJK stacks */
+  --hln-ui-font-cjk-hei: "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Hiragino Sans GB", "Source Han Sans SC", "Noto Sans SC", "Microsoft YaHei UI", "Microsoft YaHei";
+  --hln-ui-font-cjk-display: "Alibaba PuHuiTi 3.0", "HarmonyOS Sans SC", "MiSans", "OPPOSans", "PingFang SC", "Source Han Sans SC", "Noto Sans SC", "Microsoft YaHei UI";
+  --hln-ui-font-cjk-song: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STZhongsong", "FZNewShuSong-Z10S", "SimSun";
+  --hln-ui-font-cjk-kai: "LXGW WenKai", "LXGW WenKai Screen", "Kaiti SC", "STKaiti", "FangSong_GB2312", "KaiTi";
+  --hln-ui-font-cjk-mono: "Sarasa Mono SC", "Sarasa Term SC", "HarmonyOS Sans SC", "Source Han Sans Mono SC", "Noto Sans Mono CJK SC", "PingFang SC", "Microsoft YaHei UI";
+  --hln-ui-font-cjk-fangsong: "FZFSJW--GB1-0", "FangSong_GB2312", "STFangsong", "FangSong", "LXGW WenKai", "Noto Serif SC";
+
+  --hln-ui-font-cjk-active: var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-hei));
+  --hln-ui-cjk-tracking: 0.01em;
+  --hln-ui-cjk-heading-tracking: 0.02em;
+  --hln-ui-cjk-heading-weight: 700;
+
+  --hln-ui-font-geometric: "Space Grotesk", "Inter", "Helvetica Neue", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-hei)), sans-serif;
+  --hln-ui-font-neo-grotesque: "Inter", "Helvetica Neue", "Arial", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-hei)), sans-serif;
+  --hln-ui-font-editorial: "Optima", "Georgia", "Noto Serif SC", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-song)), serif;
+  --hln-ui-font-display: "Bahnschrift", "DIN Alternate", "Arial Narrow", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-display)), sans-serif;
+  --hln-ui-font-technical: "JetBrains Mono", "Cascadia Code", "SF Mono", "Consolas", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-mono)), monospace;
+  --hln-ui-font-label: "Inter", "Bahnschrift", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-hei)), sans-serif;
+  --hln-ui-font-fangsong: "Georgia", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-fangsong)), serif;
+
+  --hln-ui-font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-hei)), sans-serif;
+  --hln-ui-font-cyber-mono: "JetBrains Mono", "Share Tech Mono", "Cascadia Code", "Consolas", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-mono)), monospace;
+  --hln-ui-font-berlin: "Space Grotesk", "Bahnschrift", "Inter", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-kai)), sans-serif;
+  --hln-ui-font-condensed: "Bahnschrift Condensed", "Arial Narrow", "Roboto Condensed", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-display)), sans-serif;
+  --hln-ui-font-classic: "Palatino Linotype", "Book Antiqua", "Georgia", var(--hln-ui-font-cjk-override, var(--hln-ui-font-cjk-song)), serif;
+
+  --hln-ui-font-title: var(--hln-ui-font-geometric);
+  --hln-ui-font-form: var(--hln-ui-font-neo-grotesque);
+  --hln-ui-font-current: var(--hln-ui-font-geometric);
+
+  /* Default theme: construct-endfield (终末地工业) */
+  color-scheme: dark;
+  --hln-ui-bg-0: #090c10;
+  --hln-ui-bg-1: #12171f;
+  --hln-ui-bg-2: #19202b;
+  --hln-ui-panel-bg: #12171f;
+  --hln-ui-text: #edf2f7;
+  --hln-ui-text-muted: #9aa6b8;
+  --hln-ui-text-faint: #919fb2;
+  --hln-ui-line: #273542;
+  --hln-ui-line-strong: #3d5266;
+  --hln-ui-accent: #f2cb05;
+  --hln-ui-accent-cool: #38d9f5;
+  --hln-ui-accent-warm: #ff8c42;
+  --hln-ui-on-accent: #090c10;
+  --hln-ui-focus: #f2cb05;
+  --hln-ui-success: #3be898;
+  --hln-ui-warning: #f2cb05;
+  --hln-ui-danger: #ff5e6c;
+  --hln-ui-shadow: 3px 3px 0 rgba(0, 0, 0, 0.36);
+}
+
+[data-hln-font="geometric"] { --hln-ui-font-current: var(--hln-ui-font-geometric); }
+[data-hln-font="grotesque"] { --hln-ui-font-current: var(--hln-ui-font-neo-grotesque); }
+[data-hln-font="editorial"] { --hln-ui-font-current: var(--hln-ui-font-editorial); }
+[data-hln-font="display"]   { --hln-ui-font-current: var(--hln-ui-font-display); }
+[data-hln-font="technical"] { --hln-ui-font-current: var(--hln-ui-font-technical); }
+[data-hln-font="label"]     { --hln-ui-font-current: var(--hln-ui-font-label); }
+[data-hln-font="fangsong"]  { --hln-ui-font-current: var(--hln-ui-font-fangsong); }
+
+[data-hln-cjk-font="hei"]      { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-hei); font-size-adjust: from-font; }
+[data-hln-cjk-font="display"]  { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-display); font-size-adjust: from-font; }
+[data-hln-cjk-font="song"]     { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-song); font-size-adjust: from-font; }
+[data-hln-cjk-font="kai"]      { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-kai); font-size-adjust: from-font; }
+[data-hln-cjk-font="mono"]     { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-mono); font-size-adjust: from-font; }
+[data-hln-cjk-font="fangsong"] { --hln-ui-font-cjk-override: var(--hln-ui-font-cjk-fangsong); font-size-adjust: from-font; }
+[data-hln-cjk-font="auto"]     { --hln-ui-font-cjk-override: initial; font-size-adjust: from-font; }

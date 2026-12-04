@@ -1,0 +1,220 @@
+/* ProjectHLN UI System v4.2 - Atelier Themes (themes.css)
+   Eight architectural mineral & studio-dark dual-pigment themes.
+   Every text tier, accent, cool accent, status colour, and on-accent value
+   clears WCAG AA (4.5:1) across bg-0, bg-1, bg-2, washes, and chips. */
+
+/* ==========================================================================
+   Theme 01: atelier-limestone · 石灰岩 · 普鲁士蓝与陶赭
+   ========================================================================== */
+[data-hln-theme="atelier-limestone"],
+[data-hln-ui-root][data-hln-theme="atelier-limestone"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #f6f4ef;
+  --hln-ui-bg-1: #fcfbf8;
+  --hln-ui-bg-2: #ebe7df;
+  --hln-ui-panel-bg: rgba(252, 251, 248, 0.88);
+  --hln-ui-text: #1d2228;
+  --hln-ui-text-muted: #565e68;
+  --hln-ui-text-faint: #555d67;
+  --hln-ui-line: #e0dbd1;
+  --hln-ui-line-strong: #c9c2b5;
+  --hln-ui-accent: #214e78;
+  --hln-ui-accent-cool: #924227;
+  --hln-ui-on-accent: #fcfbf8;
+  --hln-ui-focus: #214e78;
+  --hln-ui-success: #266346;
+  --hln-ui-warning: #825314;
+  --hln-ui-danger: #a33930;
+  --hln-ui-blur: 12px;
+  --hln-ui-surface-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.78);
+  --hln-ui-shadow: 0 1px 2px rgba(29, 34, 40, 0.05), 0 10px 24px rgba(29, 34, 40, 0.07);
+}
+
+/* ==========================================================================
+   Theme 02: atelier-celadon · 青瓷 · 孔雀松与赤柿
+   ========================================================================== */
+[data-hln-theme="atelier-celadon"],
+[data-hln-ui-root][data-hln-theme="atelier-celadon"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #eef3f0;
+  --hln-ui-bg-1: #f8fbf9;
+  --hln-ui-bg-2: #e1eae5;
+  --hln-ui-panel-bg: rgba(248, 251, 249, 0.88);
+  --hln-ui-text: #1b2521;
+  --hln-ui-text-muted: #506059;
+  --hln-ui-text-faint: #4f5e57;
+  --hln-ui-line: #d5e0da;
+  --hln-ui-line-strong: #bccac2;
+  --hln-ui-accent: #1d6350;
+  --hln-ui-accent-cool: #943e23;
+  --hln-ui-on-accent: #f8fbf9;
+  --hln-ui-focus: #1d6350;
+  --hln-ui-success: #1f6548;
+  --hln-ui-warning: #7d5314;
+  --hln-ui-danger: #a13a32;
+  --hln-ui-blur: 12px;
+  --hln-ui-surface-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  --hln-ui-shadow: 0 1px 2px rgba(27, 37, 33, 0.05), 0 10px 24px rgba(27, 37, 33, 0.07);
+}
+
+/* ==========================================================================
+   Theme 03: atelier-parchment · 羊皮卷 · 赭红与爱琴海青
+   ========================================================================== */
+[data-hln-theme="atelier-parchment"],
+[data-hln-ui-root][data-hln-theme="atelier-parchment"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #f9f3e8;
+  --hln-ui-bg-1: #fffcf5;
+  --hln-ui-bg-2: #efe5d4;
+  --hln-ui-panel-bg: rgba(255, 252, 245, 0.88);
+  --hln-ui-text: #29201a;
+  --hln-ui-text-muted: #66574c;
+  --hln-ui-text-faint: #64564b;
+  --hln-ui-line: #e6dac6;
+  --hln-ui-line-strong: #d2c1a8;
+  --hln-ui-accent: #8e3b2e;
+  --hln-ui-accent-cool: #26626a;
+  --hln-ui-on-accent: #fffcf5;
+  --hln-ui-focus: #8e3b2e;
+  --hln-ui-success: #37663a;
+  --hln-ui-warning: #7b5618;
+  --hln-ui-danger: #a13529;
+  --hln-ui-blur: 12px;
+  --hln-ui-surface-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.82);
+  --hln-ui-shadow: 0 1px 2px rgba(41, 32, 26, 0.05), 0 10px 24px rgba(41, 32, 26, 0.07);
+}
+
+/* ==========================================================================
+   Theme 04: atelier-mist · 岚灰 · 群青与古铜琥珀
+   ========================================================================== */
+[data-hln-theme="atelier-mist"],
+[data-hln-ui-root][data-hln-theme="atelier-mist"] {
+  color-scheme: light;
+  --hln-ui-bg-0: #f0f2f5;
+  --hln-ui-bg-1: #fafbfd;
+  --hln-ui-bg-2: #e4e8ee;
+  --hln-ui-panel-bg: rgba(250, 251, 253, 0.88);
+  --hln-ui-text: #1c212b;
+  --hln-ui-text-muted: #565d6b;
+  --hln-ui-text-faint: #555c6a;
+  --hln-ui-line: #dce1ea;
+  --hln-ui-line-strong: #c3cbd8;
+  --hln-ui-accent: #36499b;
+  --hln-ui-accent-cool: #8a5214;
+  --hln-ui-on-accent: #fafbfd;
+  --hln-ui-focus: #36499b;
+  --hln-ui-success: #28634a;
+  --hln-ui-warning: #7e5314;
+  --hln-ui-danger: #9e3940;
+  --hln-ui-blur: 12px;
+  --hln-ui-surface-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --hln-ui-shadow: 0 1px 2px rgba(28, 33, 43, 0.05), 0 10px 24px rgba(28, 33, 43, 0.07);
+}
+
+/* ==========================================================================
+   Theme 05: atelier-obsidian · 曜石 · 鎏金黄铜与冰川蓝
+   ========================================================================== */
+[data-hln-theme="atelier-obsidian"],
+[data-hln-ui-root][data-hln-theme="atelier-obsidian"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #15171b;
+  --hln-ui-bg-1: #1c1f24;
+  --hln-ui-bg-2: #242830;
+  --hln-ui-panel-bg: rgba(28, 31, 36, 0.9);
+  --hln-ui-text: #eef0f3;
+  --hln-ui-text-muted: #9ba2ad;
+  --hln-ui-text-faint: #959ca7;
+  --hln-ui-line: #2c313a;
+  --hln-ui-line-strong: #3e4551;
+  --hln-ui-accent: #e0a94f;
+  --hln-ui-accent-cool: #6aa6d8;
+  --hln-ui-on-accent: #181a1e;
+  --hln-ui-focus: #e0a94f;
+  --hln-ui-success: #64aa7d;
+  --hln-ui-warning: #d19f47;
+  --hln-ui-danger: #de847c;
+  --hln-ui-blur: 12px;
+  --hln-ui-surface-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --hln-ui-shadow: 0 1px 2px rgba(0, 0, 0, 0.32), 0 10px 24px rgba(0, 0, 0, 0.36);
+}
+
+/* ==========================================================================
+   Theme 06: atelier-cypress · 墨柏 · 香槟沙与海沫玉
+   ========================================================================== */
+[data-hln-theme="atelier-cypress"],
+[data-hln-ui-root][data-hln-theme="atelier-cypress"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #111715;
+  --hln-ui-bg-1: #17201d;
+  --hln-ui-bg-2: #1f2b27;
+  --hln-ui-panel-bg: rgba(23, 32, 29, 0.9);
+  --hln-ui-text: #e7f0ec;
+  --hln-ui-text-muted: #94aaa0;
+  --hln-ui-text-faint: #8ea399;
+  --hln-ui-line: #25332d;
+  --hln-ui-line-strong: #374b42;
+  --hln-ui-accent: #d1b67a;
+  --hln-ui-accent-cool: #59b394;
+  --hln-ui-on-accent: #151d1a;
+  --hln-ui-focus: #d1b67a;
+  --hln-ui-success: #59b08e;
+  --hln-ui-warning: #c8a65e;
+  --hln-ui-danger: #da8378;
+  --hln-ui-blur: 12px;
+  --hln-ui-surface-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --hln-ui-shadow: 0 1px 2px rgba(0, 0, 0, 0.32), 0 10px 24px rgba(0, 0, 0, 0.36);
+}
+
+/* ==========================================================================
+   Theme 07: atelier-inkstone · 端砚 · 杏铜与紫藤灰
+   ========================================================================== */
+[data-hln-theme="atelier-inkstone"],
+[data-hln-ui-root][data-hln-theme="atelier-inkstone"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #17141a;
+  --hln-ui-bg-1: #1f1b24;
+  --hln-ui-bg-2: #28232f;
+  --hln-ui-panel-bg: rgba(31, 27, 36, 0.9);
+  --hln-ui-text: #f1ebf4;
+  --hln-ui-text-muted: #aba0b3;
+  --hln-ui-text-faint: #a196a9;
+  --hln-ui-line: #2f2837;
+  --hln-ui-line-strong: #433a4f;
+  --hln-ui-accent: #df9060;
+  --hln-ui-accent-cool: #9a8ed6;
+  --hln-ui-on-accent: #1b1720;
+  --hln-ui-focus: #df9060;
+  --hln-ui-success: #63a782;
+  --hln-ui-warning: #cea054;
+  --hln-ui-danger: #dc7f85;
+  --hln-ui-blur: 12px;
+  --hln-ui-surface-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --hln-ui-shadow: 0 1px 2px rgba(0, 0, 0, 0.32), 0 10px 24px rgba(0, 0, 0, 0.36);
+}
+
+/* ==========================================================================
+   Theme 08: atelier-midnight · 子夜 · 矢车菊蓝与铜绿
+   ========================================================================== */
+[data-hln-theme="atelier-midnight"],
+[data-hln-ui-root][data-hln-theme="atelier-midnight"] {
+  color-scheme: dark;
+  --hln-ui-bg-0: #11151c;
+  --hln-ui-bg-1: #171d26;
+  --hln-ui-bg-2: #202834;
+  --hln-ui-panel-bg: rgba(23, 29, 38, 0.9);
+  --hln-ui-text: #eaeef5;
+  --hln-ui-text-muted: #97a2b2;
+  --hln-ui-text-faint: #909baa;
+  --hln-ui-line: #26303d;
+  --hln-ui-line-strong: #394657;
+  --hln-ui-accent: #7da4e8;
+  --hln-ui-accent-cool: #55b09f;
+  --hln-ui-on-accent: #141922;
+  --hln-ui-focus: #7da4e8;
+  --hln-ui-success: #56ab89;
+  --hln-ui-warning: #c89f4e;
+  --hln-ui-danger: #d9817e;
+  --hln-ui-blur: 12px;
+  --hln-ui-surface-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --hln-ui-shadow: 0 1px 2px rgba(0, 0, 0, 0.32), 0 10px 24px rgba(0, 0, 0, 0.36);
+}

@@ -1,0 +1,190 @@
+/* ProjectHLN UI System v5 "Chord" — 向量层 (vector.css)
+
+   原则一「向量设计」的落地：图标、纹样、插画全部是代码生成的几何，
+   统一 24 栅格 + 单一描边宽度 + pathLength 归一化，因此可以「画出来」。 */
+
+/* ---------------------------------------------------------------- 图标 */
+
+.hln-v5-icon {
+  width: 1em;
+  height: 1em;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+  overflow: visible;
+}
+
+.hln-v5-icon path,
+.hln-v5-icon circle,
+.hln-v5-icon line,
+.hln-v5-icon polyline {
+  fill: none;
+  stroke: currentColor;
+}
+
+/* 静态图标：pathLength="1" + dasharray 1 → 整条路径恰好一个虚线段 */
+.hln-v5-icon[data-draw="true"] path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: hln-v5-draw var(--hln-v5-draw-duration, 520ms) var(--hln-v5-spring-gentle) both;
+  animation-delay: calc(var(--v5-i, 0) * var(--hln-v5-draw-stagger, 40ms));
+}
+
+/* ---------------------------------------------------------------- 向量舞台 */
+
+.hln-v5-vec {
+  position: relative;
+  display: block;
+  min-width: 0;
+  background: var(--hln-ui-bg-0);
+  border: var(--hln-v5-stroke-hair) solid var(--hln-ui-line);
+}
+
+.hln-v5-vec svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 注意：这里刻意不用 vector-effect: non-scaling-stroke。
+   该属性会让 Chromium 在屏幕空间里计算虚线，而 --v5-len 来自 getTotalLength()
+   的用户单位长度，缩放不为 1:1 时路径会画不满。线宽改用用户单位，
+   舞台 viewBox 固定 480×320，缩放比接近 1，线宽与虚线都准确。 */
+.hln-v5-vec__path {
+  fill: none;
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
+  stroke-dasharray: var(--v5-len, none);
+  stroke-dashoffset: 0;
+}
+
+.hln-v5-vec__path[data-kind="guide"] {
+  stroke: var(--hln-ui-line-strong);
+  stroke-width: 1;
+}
+
+.hln-v5-vec__path[data-kind="primary"] {
+  stroke: var(--hln-ui-accent);
+  stroke-width: 2;
+}
+
+.hln-v5-vec__path[data-kind="secondary"] {
+  stroke: var(--hln-ui-accent-cool);
+  stroke-width: 1.5;
+}
+
+.hln-v5-vec__path[data-kind="tertiary"] {
+  stroke: var(--hln-ui-accent-warm);
+  stroke-width: 1.5;
+}
+
+.hln-v5-vec__node {
+  fill: var(--hln-ui-bg-0);
+  stroke: var(--hln-ui-accent);
+  stroke-width: 2;
+}
+
+.hln-v5-vec[data-draw="true"] .hln-v5-vec__path {
+  stroke-dashoffset: var(--v5-len);
+  animation: hln-v5-draw var(--hln-v5-draw-duration, 720ms) var(--hln-v5-spring-gentle) both;
+  animation-delay: calc(var(--v5-i, 0) * var(--hln-v5-draw-stagger, 14ms));
+}
+
+.hln-v5-vec__caption {
+  position: absolute;
+  left: var(--hln-ui-space-3);
+  bottom: var(--hln-ui-space-2);
+  color: var(--hln-ui-text-faint);
+  font-family: var(--hln-ui-font-technical);
+  font-size: 11px;
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------------- 环境纹样
+
+   纹样是矢量：用 SVG 遮罩决定形状，颜色来自 background-color 令牌，
+   因此不出现任何手写色值，并且随主题实时换色。
+   漂移动效只移动一个周期，循环无缝。 */
+
+[data-hln-ui-root][data-hln-bg-motion] {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+[data-hln-ui-root][data-hln-bg-motion]::before {
+  content: "";
+  position: absolute;
+  inset: -96px;
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--hln-ui-line);
+  background-repeat: repeat;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+  animation: hln-v5-drift var(--v5-drift-duration, 24s) linear infinite;
+}
+
+[data-hln-ui-root][data-hln-bg-motion] > :not(.hln-stochastic-canvas) {
+  position: relative;
+  z-index: 1;
+}
+
+/* 宿主的随机点场 canvas 是「发光点 + 模糊」的旧世代环境层，
+   与 v5 的零模糊平面语言冲突 —— 宿主每次启动都会无条件创建它，
+   所以 v5 必须在版本作用域里把它关掉（v4.3 同样处理）。 */
+[data-hln-ui-root][data-hln-ui-version="v5"] > .hln-stochastic-canvas,
+[data-hln-ui-root][data-hln-ui-version="v5"] .hln-stochastic-canvas {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+[data-hln-ui-root][data-hln-bg-motion="chord-lattice"]::before {
+  --v5-period: 48px;
+  --v5-drift-duration: 28s;
+  opacity: 0.7;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath d='M24 20v8M20 24h8' stroke='black' stroke-width='1'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath d='M24 20v8M20 24h8' stroke='black' stroke-width='1'/%3E%3C/svg%3E");
+  -webkit-mask-size: 48px 48px;
+  mask-size: 48px 48px;
+}
+
+[data-hln-ui-root][data-hln-bg-motion="chord-rules"]::before {
+  --v5-period: 32px;
+  --v5-drift-duration: 22s;
+  opacity: 0.55;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M0 16h32' stroke='black' stroke-width='1'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M0 16h32' stroke='black' stroke-width='1'/%3E%3C/svg%3E");
+  -webkit-mask-size: 32px 32px;
+  mask-size: 32px 32px;
+}
+
+[data-hln-ui-root][data-hln-bg-motion="chord-hatch"]::before {
+  --v5-period: 16px;
+  --v5-drift-duration: 16s;
+  opacity: 0.5;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M0 16L16 0' stroke='black' stroke-width='1'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M0 16L16 0' stroke='black' stroke-width='1'/%3E%3C/svg%3E");
+  -webkit-mask-size: 16px 16px;
+  mask-size: 16px 16px;
+}
+
+[data-hln-ui-root][data-hln-bg-motion="chord-dots"]::before {
+  --v5-period: 24px;
+  --v5-drift-duration: 20s;
+  opacity: 0.75;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='12' cy='12' r='1.2' fill='black'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='12' cy='12' r='1.2' fill='black'/%3E%3C/svg%3E");
+  -webkit-mask-size: 24px 24px;
+  mask-size: 24px 24px;
+}
+
+[data-hln-ui-root][data-hln-bg-motion="chord-quiet"]::before {
+  display: none;
+}

@@ -1,0 +1,143 @@
+/* ProjectHLN UI System v5 "Chord" — 动效层 (motion.css)
+
+   v5 自定动效契约（已获授权放开）：
+   - 缓动一律来自阻尼弹簧的解析解（springs.css 里的 linear()），不用手调贝塞尔；
+   - 允许路径描绘（stroke-dashoffset）、裁切揭示（clip-path）与循环环境漂移；
+   - 循环动效只允许出现在环境纹样层，且必须能被 prefers-reduced-motion 关掉；
+   - 不允许动画化会触发布局的属性（width/height/top/left/margin）。 */
+
+[data-hln-motion][data-hln-motion-state="enter"] {
+  animation-duration: var(--hln-v5-spring-snappy-duration);
+  animation-timing-function: var(--hln-v5-spring-snappy);
+  animation-fill-mode: both;
+  animation-delay: calc(var(--hln-ui-motion-index, 0) * var(--hln-ui-motion-stagger));
+}
+
+[data-hln-motion][data-hln-motion-state="enter"][data-hln-motion-variant="chord-rise"] {
+  animation-name: hln-v5-rise;
+}
+
+[data-hln-motion][data-hln-motion-state="enter"][data-hln-motion-variant="chord-settle"] {
+  animation-name: hln-v5-settle;
+  animation-duration: var(--hln-v5-spring-gentle-duration);
+  animation-timing-function: var(--hln-v5-spring-gentle);
+}
+
+[data-hln-motion][data-hln-motion-state="enter"][data-hln-motion-variant="chord-pop"] {
+  animation-name: hln-v5-pop;
+  animation-duration: var(--hln-v5-spring-bouncy-duration);
+  animation-timing-function: var(--hln-v5-spring-bouncy);
+}
+
+[data-hln-motion][data-hln-motion-state="enter"][data-hln-motion-variant="chord-wipe"] {
+  animation-name: hln-v5-wipe;
+  animation-duration: var(--hln-v5-spring-gentle-duration);
+  animation-timing-function: var(--hln-v5-spring-gentle);
+}
+
+[data-hln-motion][data-hln-motion-state="enter"][data-hln-motion-variant="chord-slide-left"] {
+  animation-name: hln-v5-slide-left;
+}
+
+[data-hln-motion][data-hln-motion-state="enter"][data-hln-motion-variant="chord-slide-right"] {
+  animation-name: hln-v5-slide-right;
+}
+
+[data-hln-motion][data-hln-motion-state="enter"][data-hln-motion-variant="chord-type"] {
+  animation-name: hln-v5-type;
+  animation-duration: var(--hln-v5-spring-stiff-duration);
+  animation-timing-function: var(--hln-v5-spring-stiff);
+}
+
+[data-hln-motion][data-hln-motion-state="enter"][data-hln-motion-variant="chord-draw"] {
+  animation-name: hln-v5-draw-plane;
+  animation-duration: var(--hln-v5-spring-gentle-duration);
+  animation-timing-function: var(--hln-v5-spring-gentle);
+}
+
+@keyframes hln-v5-rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes hln-v5-settle {
+  from { opacity: 0; transform: scale(0.965); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes hln-v5-pop {
+  from { opacity: 0; transform: scale(0.88); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes hln-v5-wipe {
+  from { opacity: 0; clip-path: inset(0 100% 0 0); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); }
+}
+
+@keyframes hln-v5-slide-left {
+  from { opacity: 0; transform: translateX(-14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes hln-v5-slide-right {
+  from { opacity: 0; transform: translateX(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes hln-v5-type {
+  from { opacity: 0; transform: translateX(-4px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes hln-v5-draw-plane {
+  from { opacity: 0; clip-path: inset(0 0 100% 0); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); }
+}
+
+/* 路径描绘：配合 pathLength 或 --v5-len 使用 */
+@keyframes hln-v5-draw {
+  to { stroke-dashoffset: 0; }
+}
+
+/* 环境纹样漂移：一次只移动一个周期，循环无缝 */
+@keyframes hln-v5-drift {
+  to { transform: translate3d(var(--v5-period, 48px), var(--v5-period, 48px), 0); }
+}
+
+/* 列表项错峰 */
+[data-hln-motion="item"][data-hln-motion-state="enter"] {
+  animation-name: hln-v5-rise;
+}
+
+/* 弹簧预设工具类（供宿主直接使用） */
+.hln-v5-spring-snappy { transition-timing-function: var(--hln-v5-spring-snappy); }
+.hln-v5-spring-gentle { transition-timing-function: var(--hln-v5-spring-gentle); }
+.hln-v5-spring-bouncy { transition-timing-function: var(--hln-v5-spring-bouncy); }
+.hln-v5-spring-stiff { transition-timing-function: var(--hln-v5-spring-stiff); }
+
+/* 宿主级动效开关 */
+[data-hln-ui-root][data-hln-motion="off"] *,
+[data-hln-ui-root][data-hln-motion="off"] *::before,
+[data-hln-ui-root][data-hln-motion="off"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-hln-ui-root][data-hln-ui-version="v5"] *,
+  [data-hln-ui-root][data-hln-ui-version="v5"] *::before,
+  [data-hln-ui-root][data-hln-ui-version="v5"] *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  [data-hln-ui-root][data-hln-ui-version="v5"] [data-hln-bg-motion]::before,
+  [data-hln-ui-root][data-hln-ui-version="v5"] .hln-v5-vec[data-draw="true"] .hln-v5-vec__path,
+  [data-hln-ui-root][data-hln-ui-version="v5"] .hln-v5-icon[data-draw="true"] path {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
